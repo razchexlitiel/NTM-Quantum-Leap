@@ -1,0 +1,1569 @@
+itemGroup.tabTest=Onglet Test du technicien nucléaire
+itemGroup.tabParts=Ressources NTM et parties
+itemGroup.tabBlocks=Blocs et machines NTM
+itemGroup.tabNuke=Bombes et engins NTM
+itemGroup.tabMachine=Patrons NTM
+
+achievement.sacrifice=Sororicide
+achievement.sacrifice.desc=Affrontez le feu et vivez.
+achievement.impossible=Littéralement impossible
+achievement.impossible.desc=Vous ne pouvez pas obtenir cette réussite.
+
+potion.hbm_taint=Contaminé
+
+hbmfluid.none=Aucun
+hbmfluid.water=Eau
+hbmfluid.steam=vapeur
+hbmfluid.lava=Lave
+hbmfluid.uf6=Hexafluorure d'uranium
+hbmfluid.puf6=Hexafluorure de plutonium
+hbmfluid.deuterium=Deuterium
+hbmfluid.tritium=Tritium
+hbmfluid.oil=Pétrole brut
+hbmfluid.hotoil=Pétrole brut chaud
+hbmfluid.smear=Huile industrielle
+hbmfluid.reclaimed=Huile industrielle récupérée
+hbmfluid.petroil=Pétrole
+hbmfluid.lubricant=Lubrifiant pour moteur
+hbmfluid.diesel=Diesel
+hbmfluid.kerosene=Kérosène
+hbmfluid.gas=Gaz naturel
+hbmfluid.coolant=Liquide de refroidissement
+hbmfluid.amat=Antimatière
+hbmfluid.aschrab=Antischrabidium
+hbmfluid.heavyoil=Pétrole lourd
+hbmfluid.bitumen=Bitume
+hbmfluid.heatingoil=Huile de chauffage
+hbmfluid.naphtha=Naphta
+hbmfluid.lightoil=Huile légère
+hbmfluid.petroleum=Gaz pétrolier
+hbmfluid.peroxide=Peroxyde d'hydrogène
+hbmfluid.watz=Boue vénéneuse
+hbmfluid.biogas=Biogaz
+hbmfluid.biofuel=Biocarburant
+hbmfluid.sas3=Trisulfure de schrabidium
+hbmfluid.nitan=Super carburant NITAN © 100 Octane
+hbmfluid.cryogel=Cryogel
+
+chem.TEST=Test
+chem.FP_HEAVYOIL=Traitement du pétrole lourd
+chem.FP_SMEAR=Traitement de l'huile industrielle
+chem.FP_NAPHTHA=Traitement de naphta
+chem.FP_LIGHTOIL=Traitement de l'huile légère
+chem.FR_REOIL=Retraitement de l'huile
+chem.FR_PETROIL=Mélange du Pétrole
+chem.OIL_SAND=Extraction du sable de goudron
+chem.FC_BITUMEN=Cracking du bitume
+chem.FC_I_NAPHTHA=Cracking de l'huile industrielle
+chem.FC_GAS_PETROLEUM=Cracking du gaz
+chem.FC_DIESEL_KEROSENE=Cracking du diesel
+chem.FC_KEROSENE_PETROLEUM=Cracking du kérosène
+chem.CC_OIL=Liquéfaction du charbon
+chem.CC_I=Liquéfaction améliorée du charbon
+chem.CC_HEATING=Liquéfaction avancée du charbon
+chem.CC_HEAVY=Liquéfaction de base du charbon
+chem.CC_NAPHTHA=Liquéfaction du charbon de naphte
+chem.ASPHALT=Production d'asphalte
+chem.COOLANT=Mélange de liquide de refroidissement
+chem.DESH=Production de Desh
+chim.PEROXIDE=Production de peroxyde d'hydrogène
+chem.CIRCUIT_4=Production de circuits overclockés
+chem.CIRCUIT_5=Production de circuits haute performance
+chem.SF_OIL=Solidification du pétrole brut
+chem.SF_HEAVYOIL=Solidification de l'huile lourde
+chem.SF_SMEAR=Solidification d'huile industrielle
+chem.SF_HEATINGOIL=Solidification d'huile de chauffage
+chem.SF_RECLAIMED=Solidification de l'huile récupérée
+chem.SF_PETROIL=Petroil Solidification
+chem.SF_LUBRICANT=Solidification du lubrifiant
+chem.SF_NAPHTHA=Naphtha Solidification
+chem.SF_DIESEL=Solidification du diesel
+chem.SF_LIGHTOIL=Solidification de l'huile légère
+chem.SF_KEROSENE=Solidification du kérosène
+chem.SF_GAS=Solidification du gaz naturel
+chem.SF_PETROLEUM=Solidification du gaz de pétrole
+chem.SF_BIOGAS=Solidification du biogaz
+chem.SF_BIOFUEL=Solidification des biocarburants
+chem.POLYMER=Synthèse de polymère
+chem.DEUTERIUM=Extraction du deutérium
+chem.STEAM=Chauffe de l'eau
+chem.YELLOWCAKE=Production de yellowcake
+chem.UF6=Production d'hexafluorure d'uranium
+chem.PUF6=Production d'hexafluorure de plutonium
+chem.BP_BIOGAS=Production de biogaz
+chem.BP_BIOFUEL=Transestérification du biocarburant
+ch.SAS3=Production de schrabidium et de trisulfure
+chem.NITAN=Mélange de super carburant NITAN
+chem.DYN_SCHRAB=Dynosynthèse du schrabidium
+chem.DYN_EUPH=Dynosynthèse de l'euphémium
+chem.DYN_DNT=Dynosynthèse du dineutronium
+
+item.record.lc.desc=Valve - Guitare adrénaline diabolique / noyau lambda
+item.record.ss.desc=Valve - balayage de secteur
+item.record.vc.desc=Valve - Combat Vortal
+
+death.attack.nuclearBlast =%1$s a été emporté par une explosion nucléaire.
+death.attack.revolverBullet =%1$s a été abattu dans la tête par %2$s.
+death.attack.mudPoisoning =%1$s est mort dans de la boue vénéneuse.
+death.attack.euthanized =%1$s a été euthanasié par %2$s.
+death.attack.euthanizedSelf =%1$s s'est euthanasié, quel idiot.
+death.attack.euthanizedSelf2 =%1$s a remporte les Darwin Awards.
+death.attack.tau =%1$s a été criblé de %2$s en utilisant des tauons chargés négativement.
+death.attack.tauBlast =%1$s a chargé le XVL1456 trop longtemps et a été déchiqueter en morceaux.
+death.attack.chopperBullet =%1$s a été rekt par %2$s.
+death.attack.cmb =%1$s a été remplacé par %2$s.
+death.attack.subAtomic=Les atomes de %1$s ont été détruits par %2$s.
+death.attack.subAtomic2 =%1$s était QPU-désaligné parce que %2$s altéré de sa vitesse de facto.
+death.attack.subAtomic3=La divergence de %1$s est tombée en dessous de 1% à cause de %2$s.
+death.attack.subAtomic4 =%1$s a été divisé par zéro par %2$s.
+death.attack.subAtomic5 =%1$s a été annulé par %2$s.
+death.attack.radiation =%1$s est mort d'un empoisonnement par radiation.
+death.attack.acid =%1$s est tombé en acide.
+death.attack.suicide =%1$s a explosé.
+death.attack.electrified =%1$s a été électrifié par %2$s.
+death.attack.flamethrower =%1$s a été incinéré par %2$s.
+death.attack.plasma =%1$s a été immolé par %2$s.
+death.attack.ice =%1$s a été transformé en popsicle par %2$s.
+death.attack.cheater=Les intestins de%1$s transformés en avoine. (???)
+death.attack.laser =%1$s a été transformé en cendres par %2$s.
+death.attack.rubble =%1$s a été écrasé par des débris.
+death.attack.shrapnel =%1$s a été déchiqueté par un shrapnel.
+death.attack.teleporter =%1$s a été téléporté dans le néant.
+death.attack.blackhole =%1$s a été spaghettisé.
+death.attack.blender =%1$s a été coupé en morceaux de petite taille.
+death.attack.meteorite =%1$s a été touché par une chute de roches de l'espace.
+death.attack.boxcar =%1$s a été écrasé par un wagon tombant. Tant pis.
+death.attack.broadcast =%1$s ont leur cerveau fondu.
+
+item.ntm_q.redstone_sword=Épée de Redstone
+item.ntm_q.big_sword=Grande Epee
+item.ntm_q.test_nuke_igniter=Allumeur
+item.ntm_q.test_nuke_propellant=propulseur
+item.ntm_q.test_nuke_tier1_shielding=Réflecteur de neutrons (niveau 1)
+item.ntm_q.test_nuke_tier2_shielding=Réflecteur de neutrons (niveau 2)
+item.ntm_q.test_nuke_tier1_bullet=Projectile d'U235 (Niveau 1)
+item.ntm_q.test_nuke_tier2_bullet=Projectile MOX (niveau 2)
+item.ntm_q.test_nuke_tier1_target=Cible d'U235 sous-critique (niveau 1)
+item.ntm_q.test_nuke_tier2_target=Cible MOX sous-critique (niveau 2)
+
+item.ntm_q.gadget_explosive=Agent propulseur
+item.ntm_q.gadget_explosive8=Paquet d'agent propulseur
+item.ntm_q.gadget_wireing=Câblage
+item.ntm_q.gadget_core=Noyau de plutonium
+
+item.ntm_q.boy_igniter=Bombe allumeur
+item.ntm_q.boy_propellant=Agent propulseur
+item.ntm_q.boy_bullet=Projectile d'U235
+item.ntm_q.boy_target=Cible d'U235 sous-critique
+item.ntm_q.boy_shielding=Blindage des neutrons
+
+item.ntm_q.man_explosive=Agent propulseur
+item.ntm_q.man_explosive8=Paquet d'agent propulseur
+item.ntm_q.man_igniter=Bombe allumeur
+item.ntm_q.man_core=Noyau de plutonium
+
+item.ntm_q.mike_core=Réservoir de deutérium revêtu d'uranium
+item.ntm_q.mike_deut=Réservoir de deutérium
+item.ntm_q.mike_cooling_unit=Unité de refroidissement du deutérium
+
+item.ntm_q.tsar_core=Coeur de Tsar Bomba
+
+item.ntm_q.fleija_igniter=Pulse Igniter
+item.ntm_q.fleija_propellant=Agent propulseur de Schrabidium
+item.ntm_q.fleija_core=F.L.E.I.J.A Uranium 235 Charge
+
+container.nukeGadget=Le gadget
+container.nukeBoy=Little Boy
+container.nukeMan=Fat Man
+container.nukeMike=Ivy Mike
+container.nukeTsar=Tsar Bomba
+container.nukeFleija=F.L.E.I.J.A
+container.nukePrototype=Le prototype
+container.nukeCustom=Nuke personnalisé
+
+container.bombMulti=Bombe polyvalente
+
+block.ntm_q.nuke_gadget=Le gadget
+block.ntm_q.nuke_boy=Little Boy
+block.ntm_q.nuke_man=Fat Man
+block.ntm_q.nuke_mike=Ivy Mike
+block.ntm_q.nuke_tsar=Tsar Bomba
+block.ntm_q.nuke_fleija=F.L.E.I.J.A
+block.ntm_q.nuke_prototype=Le prototype
+block.ntm_q.nuke_custom=Nuke personnalisé
+
+block.ntm_q.bomb_multi=Bombe polyvalente
+block.ntm_q.rejuvinator=Dispositif de recréation
+
+block.ntm_q.flame_war=Flame War in a box
+block.ntm_q.float_bomb=Bombe à lévitation
+block.ntm_q.therm_endo=Bombe endothermique
+block.ntm_q.therm_exo=Bombe exothermique
+block.ntm_q.emp_bomb=Bombe IEM
+
+block.ntm_q.crashed_bomb=Dud
+block.ntm_q.boxcar=Wagon
+
+block.ntm_q.turret_light=Tourelle à mitrailleuse légère
+block.ntm_q.turret_heavy=Tourelle à mitrailleuse lourde
+block.ntm_q.turret_rocket=Tourelle lance roquettes
+block.ntm_q.turret_flamer=Tourelle lance-flammes
+block.ntm_q.turret_tau=Tourelle à Tauon
+block.ntm_q.turret_spitfire=Tourelle Je n'ai pas de nom pour le moment [WIP]
+block.ntm_q.turret_cwis=Phalanx Mk-15 CIWS
+block.ntm_q.turret_cheapo=Sentinelle à minigun
+block.ntm_q.machine_radar=Radar
+container.radar=Radar
+
+item.ntm_q.turret_control=Contrôleur de tourelle
+item.ntm_q.turret_chip=Puce AI pour tourelle
+item.ntm_q.turret_biometry=Carte de télémétrie pour tourelle
+
+block.ntm_q.crate=Caisse de ravitaillement
+block.ntm_q.marker_structure=Marqueur de structure multibloc
+
+block.ntm_q.machine_difurnace_off=Four d'alliage
+block.ntm_q.machine_difurnace_on=Four d'alliage
+container.diFurnace=Four d'alliage
+block.ntm_q.machine_centrifuge=Centrifugeuse
+container.centrifuge=Centrifugeuse
+block.ntm_q.machine_uf6_tank=Réservoir d'hexafluorure d'uranium
+container.uf6_tank=Réservoir d'UF6
+block.ntm_q.machine_puf6_tank=Réservoir d'hexafluorure de plutonium
+container.puf6_tank=Réservoir de PuF6
+block.ntm_q.machine_reactor=Reacteur de fusion
+container.reactor=Réacteur de fusion
+block.ntm_q.machine_nuke_furnace_off=Four à énergie nucléaire
+block.ntm_q.machine_nuke_furnace_on=Four à énergie nucléaire
+container.nukeFurnace=Four à énergie nucléaire
+block.ntm_q.machine_rtg_furnace_off=Four RTG
+block.ntm_q.machine_rtg_furnace_on=Four RTG
+container.rtgFurnace=Four RTG
+block.ntm_q.machine_electric_furnace_off=Four electrique
+block.ntm_q.machine_electric_furnace_on=Four electrique
+container.electricFurnace=Four électrique
+block.ntm_q.machine_generator=Réacteur nucléaire
+container.generator=Réacteur nucléaire
+block.ntm_q.red_wire_coated=Câble en cuivre rouge isolé
+block.ntm_q.machine_deuterium=Extracteur de deutérium
+container.machine_deuterium=Extracteur de deutérium
+block.ntm_q.machine_battery=Bloc de stockage d'énergie
+container.battery=Bloc de stockage d'énergie
+block.ntm_q.machine_coal_off=Générateur à charbon
+block.ntm_q.machine_coal_on=Générateur à charbon
+container.machineCoal=Générateur à charbon
+block.ntm_q.launch_pad=Base de lancement des missiles
+container.launchPad=Base de lancement des missiles
+block.ntm_q.book_guide=Guide du petit ingénieur nucléaire par Hbm
+block.ntm_q.machine_schrabidium_transmutator=Dispositif de transmutation de Schrabidium
+container.machine_schrabidium_transmutator=Dispositif de transmutation de Schrabidium
+block.ntm_q.machine_diesel=Générateur diesel
+container.machineDiesel=Générateur diesel
+block.ntm_q.machine_shredder=Broyeur
+container.machineShredder=Broyeur
+block.ntm_q.machine_combine_factory=Usine en acier CMB
+container.machineCMB=Usine en acier CMB
+block.ntm_q.machine_teleporter=Téléporteur
+container.teleporter=Téléporteur
+block.ntm_q.machine_reix_mainframe=Mainframe Rei-X (WIP)
+container.reix=Mainframe Rei-X
+block.ntm_q.machine_industrial_generator=Générateur industriel
+container.iGenerator=Générateur industriel
+block.ntm_q.machine_cyclotron=Cyclotron
+container.cyclotron=Cyclotron
+block.ntm_q.machine_well=Derrick
+block.ntm_q.machine_pumpjack=Pumpjack
+block.ntm_q.oil_pipe=Tuyau d'extraction de pétrole brut
+container.oilWell=Derrick
+container.pumpjack=Pumpjack
+block.ntm_q.machine_refinery=Raffinerie de pétrole
+container.machineRefinery=Raffinerie de pétrole
+block.ntm_q.oil_duct=Tuyau de pétrole
+block.ntm_q.oil_duct_solid=Tuyau de pétrole isolé
+block.ntm_q.machine_flare=Bruleur à gaz
+container.gasFlare=Bruleur à gaz
+block.ntm_q.gas_duct=Tuyau de gaz
+block.ntm_q.gas_duct_solid=Tuyau de gaz isolé
+block.ntm_q.machine_drill=Foreuse minière automatique
+container.miningDrill=Foreuse minière automatique
+block.ntm_q.drill_pipe=Tube de forage
+block.ntm_q.machine_assembler=Machine d'assemblage
+container.assembler=Machine d'assemblage
+block.ntm_q.machine_chemplant=Usine chimique
+container.chemplant=Usine chimique
+block.ntm_q.fluid_duct=Tuyau de fluide universel
+block.ntm_q.machine_fluidtank=Réservoir
+container.fluidtank=Réservoir
+block.ntm_q.machine_turbofan=Turbofan
+container.turbofan=Turbofan
+block.ntm_q.crate_iron=Caisse de fer
+container.crateIron=Caisse de fer
+block.ntm_q.crate_steel=Caisse en acier
+container.crateSteel=Caisse en acier
+block.ntm_q.machine_press=Presse à vapeur
+container.press=Presse à vapeur
+block.ntm_q.machine_siren=sirene
+container.sirene=sirene
+block.ntm_q.machine_radgen=Moteur alimenté par rayonnement [WIP]
+container.radGen=Moteur alimenté par rayonnement [WIP]
+
+block.ntm_q.broadcaster_pc=Radio corrompu
+
+block.ntm_q.red_pylon=Pôle électrique
+item.ntm_q.wiring_red_copper=Tambour de câble
+
+block.ntm_q.rail_highspeed=Rail à haute vitesse
+block.ntm_q.rail_booster=Rail d'accélération haute vitesse
+
+block.ntm_q.factory_titanium_hull=Coque d'usine de base
+block.ntm_q.factory_titanium_furnace=Trappe d'accès d'usine de base
+block.ntm_q.factory_titanium_conductor=Port électrique d'usine de base
+block.ntm_q.factory_titanium_core=Composant de base d'usine de base
+item.ntm_q.factory_core_titanium=Cluster d'énergie d'usine de base
+container.factoryTitanium=Usine de base
+block.ntm_q.factory_advanced_hull=Coque d'usine avancée
+block.ntm_q.factory_advanced_furnace=Trappe d'accès d'usine avancée
+block.ntm_q.factory_advanced_conductor=Port électrique d'usine avancée
+block.ntm_q.factory_advanced_core=Composant de base d'usine avancée
+item.ntm_q.factory_core_advanced=Cluster d'énergie d'usine avancée
+container.factoryAdvanced=Usine avancée
+
+block.ntm_q.reactor_element=Chambre du reacteur
+block.ntm_q.reactor_control=Tiges de contrôle
+block.ntm_q.reactor_hatch=Trappe d'accès du réacteur
+block.ntm_q.reactor_conductor=Port électrique du réacteur
+block.ntm_q.reactor_computer=Panneau de contrôle du réacteur
+container.reactorMultiblock=Grand réacteur nucléaire
+
+block.ntm_q.fusion_conductor=Aimant supraconducteur
+block.ntm_q.fusion_center=Pièce d'aimant central
+block.ntm_q.fusion_motor=Morceau de moteur à aimant
+block.ntm_q.fusion_heater=Chauffeur de plasma
+block.ntm_q.fusion_hatch=Trappe d'accès du réacteur de fusion
+block.ntm_q.fusion_core=Contrôle du réacteur à fusion
+block.ntm_q.plasma=Plasma
+container.fusionMultiblock=Grand réacteur à fusion
+
+block.ntm_q.watz_element=Chambre à réaction Watz
+block.ntm_q.watz_control=Barres de contrôle renforcé
+block.ntm_q.watz_cooler=Super-refroidisseur de réacteur Watz
+block.ntm_q.watz_end=Element de stabilite du reacteur Watz
+block.ntm_q.watz_hatch=Trappe d'accès du réacteur Watz
+block.ntm_q.watz_conductor=Port électrique Watz
+block.ntm_q.watz_core=Contrôle du réacteur Watz
+container.watzPowerplant=Centrale électrique Watz
+
+block.ntm_q.fwatz_conductor=Aimant supraconducteur 4000K
+block.ntm_q.fwatz_cooler=Coque de liquide de refroidissement régénératif
+block.ntm_q.fwatz_tank=Réservoir de liquide de refroidissement régénératif
+block.ntm_q.fwatz_scaffold=Support structurel de l'usine à fusion Watz
+block.ntm_q.fwatz_hatch=Trappe d'accès d'Usine à fusion Watz
+block.ntm_q.fwatz_computer=Matrice de calcul du réacteur à fusion Watz
+block.ntm_q.fwatz_core=Contrôle du réacteur à fusion Watz
+block.ntm_q.fwatz_plasma=Plasma déstabiliser d'antischrabidium
+container.fusionaryWatzPlant=Usine à fusion Watz
+
+block.ntm_q.machine_rtg_grey=Générateur RT
+container.rtg=Générateur RT
+block.ntm_q.machine_rtg_red=Générateur électrique à explosion
+block.ntm_q.machine_rtg_orange=Générateur RT puissant
+block.ntm_q.machine_rtg_yellow=Réacteur à supercarburant d'Australium
+block.ntm_q.machine_rtg_green=Générateur à Verticium
+block.ntm_q.machine_rtg_cyan=Générateur à désintégration de Schrabidium (WIP)
+block.ntm_q.machine_rtg_blue=Générateur à convection
+block.ntm_q.machine_rtg_purple=Générateur à annihilation d'antimatière
+
+block.ntm_q.machine_spp_bottom=Générateur de potentiel SPE (bas)
+block.ntm_q.machine_spp_top=Générateur de potentiel SPE (en haut)
+
+block.ntm_q.ams_limiter=Stabilisateur AMS [WIP]
+container.amsLimiter=Stabilisateur AMS [WIP]
+block.ntm_q.ams_emitter=Emetteur AMS [WIP]
+container.amsEmitter=Emetteur AMS [WIP]
+block.ntm_q.ams_base=Base AMS [WIP]
+container.amsBase=Base AMS [WIP]
+
+item.ntm_q.template_folder=Dossier de patrons
+item.ntm_q.fluid_identifier=Identifiant de fluide
+item.ntm_q.assembly_template=Modèle d'assemblage:
+item.ntm_q.chemistry_template=Modèle de chimie:
+item.ntm_q.siren_track=Alarme pour sirene
+
+item.ntm_q.fuse=Fusible
+
+block.ntm_q.test_nuke=Nuke de test
+
+item.ntm_q.ingot_uranium=Lingot d'uranium
+item.ntm_q.ingot_u235=Lingot d'd'U235
+item.ntm_q.ingot_u238=d'U238 Lingot
+item.ntm_q.ingot_u238m2=Lingot Metastable d'U238-2
+item.ntm_q.ingot_plutonium=Lingot de plutonium
+item.ntm_q.ingot_pu238=Pu238 Lingot
+item.ntm_q.ingot_pu239=Pu239 lingot
+item.ntm_q.ingot_pu240=Pu240 Lingot
+item.ntm_q.ingot_titanium=Lingot de titane
+item.ntm_q.sulfur=Soufre
+
+item.ntm_q.niter=Nitre
+item.ntm_q.ingot_copper=Cuivre de qualité industrielle
+item.ntm_q.ingot_red_copper=Minecraft Grade Cuivre
+item.ntm_q.ingot_tungsten=Lingot de tungstène
+item.ntm_q.ingot_aluminium=Lingot d'aluminium
+item.ntm_q.fluorite=Fluorite
+item.ntm_q.ingot_steel=Lingot d'acier
+item.ntm_q.plate_steel=Plaque d'acier
+item.ntm_q.ingot_beryllium=Lingot de beryllium
+item.ntm_q.plate_schrabidium=Plaque de schrabidium
+item.ntm_q.ingot_schrabidium=Lingot de Schrabidium
+item.ntm_q.nugget_schrabidium=Pépite de Schrabidium
+item.ntm_q.plate_copper=Plaque de cuivre
+item.ntm_q.board_copper=Panneau de cuivre
+item.ntm_q.ingot_advanced_alloy=Lingot d'alliage avanc \ u00e9
+item.ntm_q.plate_advanced_alloy=Plaque d'alliage avancée
+item.ntm_q.wire_advanced_alloy=Super conducteur
+item.ntm_q.coil_advanced_alloy=Bobine supraconductrice
+item.ntm_q.coil_advanced_torus=Bobine annulaire super conductrice
+item.ntm_q.coil_gold=Bobine d'or
+item.ntm_q.coil_gold_torus=Bobine d'anneau d'or
+item.ntm_q.lithium=Cube de lithium
+item.ntm_q.ingot_magnetized_tungsten=Lingot de tungstène magnétisé
+item.ntm_q.ingot_combine_steel=Lingot d'acier CMB
+item.ntm_q.plate_combine_steel=Plaque d'acier CMB
+item.ntm_q.wire_magnetized_tungsten=Conducteur superbe de haute temperature de 4000K
+item.ntm_q.coil_magnetized_tungsten=Bobine supraconductrice haute température 4000K
+item.ntm_q.plate_mixed=Plaque mixte
+item.ntm_q.plate_paa=Plaque d'alliage PaA
+item.ntm_q.ingot_dura_steel=Lingot d'acier haute vitesse
+item.ntm_q.ingot_polymer=Lingot de polymère
+item.ntm_q.bolt_dura_steel=Boulon en acier haute vitesse
+item.ntm_q.pipes_steel=Pipes en acier
+item.ntm_q.drill_titanium=Foret en titane
+item.ntm_q.bolt_tungsten=Boulon de tungstène
+item.ntm_q.bolt_compound=Arbre à turbine renforcé
+item.ntm_q.plate_polymer=Isolateur
+
+item.ntm_q.ingot_australium=Lingot d'australium
+item.ntm_q.ingot_weidanium=Lingot de Weidanium
+item.ntm_q.ingot_reiium=Lingot de reiium
+item.ntm_q.ingot_unobtainium=Lingot d'unobtainium
+item.ntm_q.ingot_daffergon=Lingot de daffergon
+item.ntm_q.ingot_verticium=Lingot de Verticium
+item.ntm_q.nugget_australium=Pépite d'australium
+item.ntm_q.nugget_weidanium=Pépite de Weidanium
+item.ntm_q.nugget_reiium=Pépite de reiium
+item.ntm_q.nugget_unobtainium=P \ u00e9node d'unobtainium
+item.ntm_q.nugget_daffergon=Pépite de Daffergon
+item.ntm_q.nugget_verticium=Pépite de Verticium
+
+item.ntm_q.ingot_desh=Lingot de desh
+item.ntm_q.nugget_desh=Pépite de Desh
+item.ntm_q.powder_desh=Poudre de Desh
+item.ntm_q.powder_desh_mix=Mélange de Desh
+item.ntm_q.powder_nitan_mix=Mélange de nitanium
+item.ntm_q.powder_spark_mix=Mélange d'étincelles
+item.ntm_q.ingot_dineutronium=Lingot de dineutronium
+item.ntm_q.powder_dineutronium=Poudre de dineutronium
+item.ntm_q.nugget_dineutronium=Pépite de dineutronium
+item.ntm_q.ingot_starmetal=Lingot starmetal
+
+item.ntm_q.solid_fuel=Combustible solide
+
+item.ntm_q.nugget_u235=Pépite de d'U235
+item.ntm_q.nugget_u238=Pépite de d'U238
+item.ntm_q.nugget_pu238=Pépite de Pu238
+item.ntm_q.nugget_pu239=Pépite de Pu239
+item.ntm_q.nugget_pu240=Pépite de Pu240
+item.ntm_q.plate_titanium=Plaque en titane
+item.ntm_q.plate_aluminium=Plaque d'aluminium
+item.ntm_q.wire_red_copper=Fil de cuivre rouge
+item.ntm_q.neutron_reflector=Reflecteur neutronique
+item.ntm_q.night_vision=Lunettes de vision nocturne
+item.night_vision.description.item=Donne la vision nocturne (nécessite un set électrique complet)
+item.night_vision.description.in_armor=%s (donne la vision nocturne)
+item.ntm_q.nugget_beryllium=Pépite de béryllium
+
+item.ntm_q.wire_aluminium=Fil d'aluminium
+item.ntm_q.wire_copper=Fil de cuivre
+item.ntm_q.wire_gold=Fil d'or
+item.ntm_q.wire_schrabidium=Fil de schrabidium
+
+item.ntm_q.circuit_raw=Assemblage de circuit de base
+item.ntm_q.circuit_aluminium=Circuit de base
+item.ntm_q.circuit_copper=Circuit amélioré
+item.ntm_q.circuit_red_copper=Circuit avancée
+item.ntm_q.circuit_gold=Circuit overclocké
+item.ntm_q.circuit_schrabidium=Circuit à haute performance
+
+block.ntm_q.block_aluminium=Bloc d'aluminium
+block.ntm_q.block_copper=Bloc de cuivre
+block.ntm_q.block_fluorite=Bloc de fluorite
+block.ntm_q.block_niter=Bloc de Nitre
+block.ntm_q.block_red_copper=Bloc de cuivre rouge
+block.ntm_q.block_steel=Bloc d'acier
+block.ntm_q.block_sulfur=Bloc de soufre
+block.ntm_q.block_titanium=Bloc de titane
+block.ntm_q.block_tungsten=Bloc de tungstène
+block.ntm_q.block_uranium=Bloc d'uranium
+block.ntm_q.block_trinitite=Bloc de Trinitite
+block.ntm_q.block_beryllium=Bloc de beryllium
+block.ntm_q.block_waste=Bloc de dechets nucleaires
+block.ntm_q.block_scrap=Bloc de féraille
+block.ntm_q.block_electrical_scrap=Bloc de féraille électrique
+block.ntm_q.block_advanced_alloy=Bloc d'alliage avancée
+block.ntm_q.block_magnetized_tungsten=Bloc de tungstène magnétisé
+block.ntm_q.block_combine_steel=Bloc d'acier CMB
+block.ntm_q.block_australium=Bloc d'Australium
+block.ntm_q.block_weidanium=Bloc de Weidanium
+block.ntm_q.block_reiium=Bloc de Reiium
+block.ntm_q.block_unobtainium=Bloc d'Unobtainium
+block.ntm_q.block_daffergon=Bloc de Daffergon
+block.ntm_q.block_verticium=Bloc de Verticium
+block.ntm_q.block_desh=Bloc renforcé de Desh
+block.ntm_q.block_yellowcake=Bloc de Yellowcake
+
+block.ntm_q.ore_aluminium=Minerai d'aluminium
+block.ntm_q.ore_copper=Minerai de cuivre
+block.ntm_q.ore_fluorite=Minerai de fluorite
+block.ntm_q.ore_niter=Minerai de nitre
+block.ntm_q.ore_sulfur=Minerai de soufre
+block.ntm_q.ore_titanium=Minerai de titane
+block.ntm_q.ore_tungsten=Minerai de tungstène
+block.ntm_q.ore_uranium=Minerai d'uranium
+block.ntm_q.ore_schrabidium=Minerais de schrabidium
+block.ntm_q.ore_beryllium=Minerai de beryllium
+
+block.ntm_q.ore_nether_uranium=Minerai d'uranium
+block.ntm_q.ore_nether_plutonium=Minerai de plutonium
+block.ntm_q.ore_nether_tungsten=Minerai de tungstène du Néant
+block.ntm_q.ore_nether_sulfur=Minerai de soufre du Néant
+block.ntm_q.ore_nether_fire=Minerai de feu
+block.ntm_q.ore_nether_schrabidium=Minerais de Schrabidium
+
+block.ntm_q.ore_tikite=Trixite
+
+block.ntm_q.ore_australium=Minerais d'Australium
+block.ntm_q.ore_weidanium=Weidite
+block.ntm_q.ore_reiium=Reiite
+block.ntm_q.ore_unobtainium=Minerai de Brightblende
+block.ntm_q.ore_daffergon=Dellite
+block.ntm_q.ore_verticium=Minerai vert du dollar
+block.ntm_q.ore_rare=Minerai rare
+
+block.ntm_q.ore_oil=Dépôt pétrolier
+block.ntm_q.ore_oil_empty=Dépôt pétrolier vide
+block.ntm_q.ore_oil_sand=Sable de goudron
+
+block.ntm_q.reinforced_brick=Pierre renforcé
+block.ntm_q.reinforced_glass=Verre renforcé
+block.ntm_q.reinforced_sand=Grès rebforcée
+block.ntm_q.reinforced_light=Glowstone renforcé
+block.ntm_q.reinforced_lamp_off=Lampe renforcée
+block.ntm_q.reinforced_lamp_on=Lampe renforcée
+
+block.ntm_q.brick_concrete=Briques en béton
+block.ntm_q.brick_obsidian=Briques d'obsidienne
+block.ntm_q.brick_light=Briques légères
+block.ntm_q.asphalt=Asphalte
+
+block.ntm_q.cmb_brick=Carreau en acier CMB
+block.ntm_q.cmb_brick_reinforced=Briques de CMB renforcée
+
+block.ntm_q.gravel_obsidian=Gravier d'obsidienne
+
+block.ntm_q.seal_frame=cadre de sas de silo
+block.ntm_q.seal_controller=Commande de sas de silo
+block.ntm_q.seal_hatch=Sas de silo
+
+item.ntm_q.nugget_uranium=Pépite d'uranium
+item.ntm_q.nugget_plutonium=Pépite de plutonium
+item.ntm_q.nugget_neptunium=Pépite de neptunium
+item.ntm_q.ingot_neptunium=Lingot de neptunium
+item.ntm_q.nugget_lead=Pépite de plomb
+item.ntm_q.ingot_lead=Lingot de plomb
+block.ntm_q.block_lead=Bloc de plomb
+block.ntm_q.ore_lead=Minerai de plomb
+
+item.ntm_q.powder_lead=Poudre de plomb
+item.ntm_q.powder_neptunium=Poudre de neptunium
+item.ntm_q.powder_schrabidium=Poudre de schrabidium
+item.ntm_q.powder_iron=Poudre de fer
+item.ntm_q.powder_gold=Poudre d'or
+item.ntm_q.powder_aluminium=Poudre d'aluminium
+item.ntm_q.powder_beryllium=Poudre de beryllium
+item.ntm_q.powder_copper=Poudre de cuivre
+item.ntm_q.powder_titanium=Poudre de titane
+item.ntm_q.powder_tungsten=Poudre de tungstène
+item.ntm_q.powder_uranium=Poudre d'uranium
+item.ntm_q.powder_plutonium=Poudre de plutonium
+item.ntm_q.dust=Poussière
+item.ntm_q.powder_coal=Poudre de charbon
+item.ntm_q.powder_lapis=Poudre de lapis-lazuli
+item.ntm_q.powder_emerald=Poudre d'Emeraude
+item.ntm_q.powder_diamond=Poudre de diamant
+item.ntm_q.powder_red_copper=Poudre de cuivre rouge
+item.ntm_q.powder_steel=Poudre d'acier
+item.ntm_q.powder_magnetized_tungsten=Poudre de tungstene aimante
+item.ntm_q.powder_combine_steel=Poudre d'acier CMB
+item.ntm_q.powder_lithium=Poudre de lithium
+item.ntm_q.powder_advanced_alloy=Poudre d'alliage avancée
+item.ntm_q.powder_quartz=Poudre de quartz
+item.ntm_q.powder_power=Poudre d'énergie
+item.ntm_q.powder_iodine=Poudre d'iode
+item.ntm_q.powder_thorium=Poudre de thorium
+item.ntm_q.powder_neodymium=Poudre de neodymium
+item.ntm_q.powder_astatine=Poudre d'Astatine
+item.ntm_q.powder_caesium=Poudre de césium
+item.ntm_q.powder_australium=Poudre d'Australium
+item.ntm_q.powder_weidanium=Poudre de Weidanium
+item.ntm_q.powder_reiium=Poudre de reiium
+item.ntm_q.powder_unobtainium=Poudre d'Unobtainium
+item.ntm_q.powder_daffergon=Poudre de daffergon
+item.ntm_q.powder_verticium=Poudre de verticium
+item.ntm_q.powder_strontium=Poudre de strontium
+item.ntm_q.powder_cobalt=Poudre de cobalt
+item.ntm_q.powder_bromine=Poudre de brome
+item.ntm_q.powder_niobium=Poudre de niobium
+item.ntm_q.powder_tennessine=Poudre de Tennessine
+item.ntm_q.powder_cerium=Poudre de cérium
+item.ntm_q.powder_dura_steel=Poudre d'acier haute vitesse
+item.ntm_q.powder_polymer=Poudre de polymère
+item.ntm_q.powder_lanthanium=Poudre de lanthanium
+item.ntm_q.powder_actinium=Poudre d'actinium
+item.ntm_q.powder_lithium_tiny=Minuscule tas de poudre de lithium
+item.ntm_q.powder_cobalt_tiny=Minuscule tas de poudre de cobalt
+item.ntm_q.powder_neodymium_tiny=Minuscule tas de poudre de neodymium
+item.ntm_q.powder_niobium_tiny=Minuscule tas de poudre de niobium
+item.ntm_q.powder_cerium_tiny=Minuscule tas de poudre de cérium
+item.ntm_q.powder_lanthanium_tiny=Minuscule tas de poudre de lanthanium
+item.ntm_q.powder_actinium_tiny=Minuscule tas de poudre d'actinium
+item.ntm_q.powder_euphemium=Poudre d'Euphemium
+item.ntm_q.powder_meteorite=Poudre de météorite
+item.ntm_q.powder_meteorite_tiny=Minuscule tas de poudre de météorite
+item.ntm_q.powder_yellowcake=Yellowcake
+item.ntm_q.powder_magic=Enchantement pulvérisé
+
+item.ntm_q.fragment_neodymium=Fragment de neodymium
+item.ntm_q.fragment_cobalt=Fragment de cobalt
+item.ntm_q.fragment_niobium=Fragment de niobium
+item.ntm_q.fragment_cerium=Fragment de cerium
+item.ntm_q.fragment_lanthanium=Fragment de lanthane
+item.ntm_q.fragment_actinium=Fragment d'actinium
+item.ntm_q.fragment_meteorite=Fragment de metite
+
+item.ntm_q.battery_generic=Batterie
+item.ntm_q.battery_advanced=Batterie avancée
+item.ntm_q.battery_lithium=Batterie ion-lithium
+item.ntm_q.battery_schrabidium=Batterie de Schrabidium
+item.ntm_q.battery_spark=Batterie spark
+item.ntm_q.battery_creative=Batterie infinie
+
+item.ntm_q.battery_su=Batterie SU
+item.ntm_q.battery_su_l=Grande batterie SU
+
+item.ntm_q.battery_potato=Pile patate
+item.ntm_q.battery_potatos=potatOS
+
+item.ntm_q.battery_red_cell=Cellule d'alimentation de redstone
+item.ntm_q.battery_advanced_cell=Cellule d'alimentation avancée
+item.ntm_q.battery_lithium_cell=Pile ion-lithium
+item.ntm_q.battery_schrabidium_cell=Cellule d'alimentation de Schrabidium
+item.ntm_q.battery_red_cell_6=Sextuple cellule de puissance de Redstone
+item.ntm_q.battery_advanced_cell_4=Quadruple Advanced Power Cell
+item.ntm_q.battery_lithium_cell_3=Tripple pile ion-lithium
+item.ntm_q.battery_schrabidium_cell_2=Double pile de Schrabidium
+item.ntm_q.battery_red_cell_24=24-truple cellule de puissance de Redstone
+item.ntm_q.battery_advanced_cell_12=Douze cellule de puissance avancée
+item.ntm_q.battery_lithium_cell_6=Sextuple pile ions-lithium-ion
+item.ntm_q.battery_schrabidium_cell_4=Quadruple cellule d'alimentation de Schrabidium
+item.ntm_q.battery_spark_cell_6=Cellule d'alimentation spark
+item.ntm_q.battery_spark_cell_25=Cellule d'alimentation Spark Arcane
+
+item.ntm_q.upgrade_template=Amélioration de machine
+item.ntm_q.upgrade_speed_1=Amélioration rouge Mk.I
+item.ntm_q.upgrade_speed_2=Amélioration rouge Mk.II
+item.ntm_q.upgrade_speed_3=Amélioration rouge Mk.III
+item.ntm_q.upgrade_effect_1=Amélioration verte Mk.I
+item.ntm_q.upgrade_effect_2=Amélioration verte Mk.II
+item.ntm_q.upgrade_effect_3=Amélioration verte Mk.III
+item.ntm_q.upgrade_power_1=Amélioration bleue Mk.I
+item.ntm_q.upgrade_power_2=Amélioration bleue Mk.II
+item.ntm_q.upgrade_power_3=Amélioration bleue Mk.III
+item.ntm_q.upgrade_fortune_1=Amélioration pourpre mk.I
+item.ntm_q.upgrade_fortune_2=Amélioration pourpre Mk.II
+item.ntm_q.upgrade_fortune_3=Amélioration pourpre Mk.III
+item.ntm_q.upgrade_afterburn_1=Amélioration rose Mk.I
+item.ntm_q.upgrade_afterburn_2=Amélioration rose Mk.II
+item.ntm_q.upgrade_afterburn_3=Amélioration rose Mk.III
+
+item.ntm_q.fusion_core=Noyau de fusion
+item.ntm_q.energy_core=Noyau d'énergie improvisé
+item.ntm_q.fusion_core_infinite=Noyau de fusion infinie
+
+item.ntm_q.dynosphere_base=Dynosphere vide
+item.ntm_q.dynosphere_desh=Dynosphère de Desh
+item.ntm_q.dynosphere_desh_charged=Dynosphère de Desh (Chargée)
+item.ntm_q.dynosphere_schrabidium=Dynosphere de Schrabidium
+item.ntm_q.dynosphere_schrabidium_charged=Dynosphère de Schrabidium (Chargé)
+item.ntm_q.dynosphere_euphemium=Dynosphère d'Euphemium
+item.ntm_q.dynosphere_euphemium_charged=Dynosphère d'euphemium (Chargé)
+item.ntm_q.dynosphere_dineutronium=Dynosphère de dineutronium
+item.ntm_q.dynosphere_dineutronium_charged=Dynosphère de dineutronium (Chargé)
+
+item.ntm_q.plate_iron=Plaque de fer
+item.ntm_q.plate_lead=Plaque de plomb
+item.ntm_q.coil_copper=Bobine de cuivre
+item.ntm_q.coil_copper_torus=Bobine de cuivre annulaire
+item.ntm_q.wire_tungsten=Fil de tungstène
+item.ntm_q.coil_tungsten=Bobine de tungstène
+item.ntm_q.tank_steel=Réservoir en acier
+item.ntm_q.motor=Moteur
+item.ntm_q.centrifuge_element=Élément de centrifugeuse
+item.ntm_q.centrifuge_tower=Tour de centrifugeuse
+item.ntm_q.reactor_core=Noyau du réacteur de fusion
+item.ntm_q.pellet_rtg=Granule de plutonium 238
+item.ntm_q.pellet_rtg_weak=Granule d'uranium RTG
+item.ntm_q.rtg_unit=Unité RTG
+item.ntm_q.hazmat_cloth=Toile d'Hazmat
+item.ntm_q.asbestos_cloth=Tissu ignifuger
+item.ntm_q.filter_coal=Filtre au charbon actif
+item.ntm_q.tritium_deuterium_cake=Tritium-Deuterium-Cake
+item.ntm_q.telepad=Telepad
+item.ntm_q.entanglement_kit=Kit dimentionel
+item.ntm_q.toothpicks=Cure-dents
+item.ntm_q.ducttape=Ruban adhésif
+item.ntm_q.magnet_dee=Magnet dee
+item.ntm_q.magnet_circular=Aimant circulaire
+item.ntm_q.cyclotron_tower=Tour Cyclotron
+item.ntm_q.plate_dalekanium=Plaque de dalekanium
+item.ntm_q.biomass=Biomasse
+item.ntm_q.component_limiter=Composant du stabilisateur
+item.ntm_q.component_emitter=Composant de l'émetteur
+item.ntm_q.catalyst_clay=Catalyseur d'argile
+
+item.ntm_q.cell_empty=Cellule vide
+item.ntm_q.cell_uf6=Cellule d'hexafluorite d'uranium
+item.ntm_q.cell_puf6=Cellule d'hexafluorite de plutonium
+item.ntm_q.cell_antimatter=Cellule d'antimatiere
+item.ntm_q.cell_deuterium=Cellule du deutérium
+item.ntm_q.cell_tritium=Cellule du tritium
+item.ntm_q.cell_sas3=Cellule du trisulfure de schrabidium
+item.ntm_q.cell_anti_schrabidium=Cellule Antischrabidium
+item.ntm_q.singularity=Singularité
+item.ntm_q.singularity_counter_resonant=singularité contre résonnant
+item.ntm_q.singularity_super_heated=singularité super chauffée
+item.ntm_q.black_hole=Trou noir miniature
+item.ntm_q.crystal_xen=Cristal Xen artificiel
+item.ntm_q.pellet_antimatter=Granule antimatiere
+
+item.ntm_q.inf_water=Réservoir d'eau infini
+item.ntm_q.inf_deuterium=Réservoir de deutérium infini
+item.ntm_q.inf_tritium=Réservoir de tritium infini
+item.ntm_q.inf_coolant=Réservoir de liquide de refroidissement infini
+item.ntm_q.inf_sulfur=Cuve de soufre infinie
+item.ntm_q.inf_diesel=Réservoir diesel infini
+item.ntm_q.inf_antimatter=Réservoir d'antimatière infinie
+item.ntm_q.inf_antischrabidium=Réservoir infini d'antischrabidium
+
+item.ntm_q.oil_canola=Huile de canola brute
+
+item.ntm_q.pellet_coal=Granule de charbon dense
+
+item.ntm_q.canister_empty=Jerrican vide
+item.ntm_q.canister_smear=Jerrican d'huile industrielle
+item.ntm_q.canister_canola=Jerrican de lubrifiant pour moteur
+item.ntm_q.canister_oil=Jerrican d'huile brute
+item.ntm_q.canister_fuel=Jerrican diesel
+item.ntm_q.canister_kerosene=Jerrican de kérosène
+item.ntm_q.canister_reoil=Jerrican d'huile industrielle récupérée
+item.ntm_q.canister_petroil=Jerrican de pétrole
+item.ntm_q.canister_napalm=Jerrican de Napalm B
+item.ntm_q.canister_NITAN=Jerrican de super carburant NITAN © 100 Octane
+item.ntm_q.canister_heavyoil=Jerrican d'huile lourde
+item.ntm_q.canister_bitumen=Jerrican de bitume
+item.ntm_q.canister_heatingoil=Jerrican d'huile de chauffage
+item.ntm_q.canister_naphtha=Jerrican Naphtha
+item.ntm_q.canister_lightoil=Jerrican d'huile clairs
+item.ntm_q.canister_biofuel=Jerrican de biocarburant
+item.ntm_q.gas_empty=Bonbonne de gaz vide
+item.ntm_q.gas_full=Bonbonne de gaz
+item.ntm_q.gas_petroleum=Bonbonne de gaz de pétrole
+item.ntm_q.gas_biogas=Bonbonne de biogaz
+item.ntm_q.fluid_tank_empty=Bonbonne de fluide universel vide
+item.ntm_q.fluid_tank_full=Bonbonne de fluide universel:
+item.ntm_q.fluid_barrel_empty=Baril de fluide vide
+item.ntm_q.fluid_barrel_full=Baril de fluide remplis:
+item.ntm_q.fluid_barrel_infinite=Baril de fluide infini
+
+item.ntm_q.rod_empty=Tige vide
+item.ntm_q.rod_uranium=Tige d'uranium
+item.ntm_q.rod_u235=Tige d'U235
+item.ntm_q.rod_u238=Tige d'U238
+item.ntm_q.rod_plutonium=Tige de plutonium
+item.ntm_q.rod_pu238=Tige de Pu238
+item.ntm_q.rod_pu239=Tige de Pu239
+item.ntm_q.rod_pu240=Tige de Pu240
+item.ntm_q.rod_neptunium=Tige de neptunium
+item.ntm_q.rod_lead=Tige de plomb
+item.ntm_q.rod_schrabidium=Tige de Schrabidium
+item.ntm_q.rod_euphemium=Tige d'Euphemium
+item.ntm_q.rod_australium=Tige d'Australium
+item.ntm_q.rod_weidanium=Tige de Weidanium
+item.ntm_q.rod_reiium=Tige de reiium
+item.ntm_q.rod_unobtainium=Tige d'Unobtainium
+item.ntm_q.rod_daffergon=Tige de Daffergon
+item.ntm_q.rod_verticium=Tige de Verticium
+
+item.ntm_q.rod_dual_empty=Double tige vide
+item.ntm_q.rod_dual_uranium=Double tige d'uranium
+item.ntm_q.rod_dual_u235=Double tige d'U235
+item.ntm_q.rod_dual_u238=Double tige d'U238
+item.ntm_q.rod_dual_plutonium=Double tige de plutonium
+item.ntm_q.rod_dual_pu238=Dougle tige de Pu238
+item.ntm_q.rod_dual_pu239=Double tige de Pu239
+item.ntm_q.rod_dual_pu240=Double tige de Pu240
+item.ntm_q.rod_dual_neptunium=Double tige de Neptunium
+item.ntm_q.rod_dual_lead=Double tige de plomb
+item.ntm_q.rod_dual_schrabidium=Double tige de Schrabidium
+
+item.ntm_q.rod_quad_empty=Quatruple tige vide
+item.ntm_q.rod_quad_uranium=Quatruple tige d'uranium
+item.ntm_q.rod_quad_u235=Quadruple tige d'U235
+item.ntm_q.rod_quad_u238=Quadruple tige d'U238
+item.ntm_q.rod_quad_plutonium=Quadruple tige de Plutonium
+item.ntm_q.rod_quad_pu238=Quadruple tige de Pu238
+item.ntm_q.rod_quad_pu239=Quadruple tige de Pu239
+item.ntm_q.rod_quad_pu240=Quadruple tige de Pu240
+item.ntm_q.rod_quad_neptunium=Quadruple tige de Neptunium
+item.ntm_q.rod_quad_lead=Quadruple tige de plomb
+item.ntm_q.rod_quad_schrabidium=Quadruple tige de Schrabidium
+
+item.ntm_q.rod_uranium_fuel_depleted=Tige de combustible d'uranium appauvri
+item.ntm_q.rod_dual_uranium_fuel_depleted=Double tige de combustible d'uranium appauvri
+item.ntm_q.rod_quad_uranium_fuel_depleted=Quadruple tige de combustible d'uranium appauvri
+item.ntm_q.rod_plutonium_fuel_depleted=Tige de combustible de plutonium appauvri
+item.ntm_q.rod_dual_plutonium_fuel_depleted=Double tige de combustible de Plutonium appauvri
+item.ntm_q.rod_quad_plutonium_fuel_depleted=Quadruple tige de combustible de plutonium appauvri
+item.ntm_q.rod_mox_fuel_depleted=Tige de combustible de MOX appauvri
+item.ntm_q.rod_dual_mox_fuel_depleted=Double ige de combustible de MOX épuisée
+item.ntm_q.rod_quad_mox_fuel_depleted=Quadruple tige de combustible de MOX épuisée
+item.ntm_q.rod_schrabidium_fuel_depleted=Tige de combustible de Schrabidium épuisée
+item.ntm_q.rod_dual_schrabidium_fuel_depleted=Double tige de combustible de Schrabidium épuisée
+item.ntm_q.rod_quad_schrabidium_fuel_depleted=Quadruple tige de combustible de Schrabidium épuisée
+
+item.ntm_q.rod_waste=Tige de dechets nucleaires
+item.ntm_q.rod_dual_waste=Double tige de dechets nucleaires
+item.ntm_q.rod_quad_waste=Quadruple tige de dechets nucleaires
+
+item.ntm_q.gun_rpg=Lance roquettes
+item.ntm_q.gun_rpg_ammo=Roquettes
+item.ntm_q.gun_stinger=FIM-92 Stinger
+item.ntm_q.gun_skystinger=One Sky Stinger
+item.ntm_q.gun_stinger_ammo=Roquettes Stinger
+
+item.ntm_q.flame_pony=Peinture d'un poney de bande dessinée
+item.ntm_q.flame_conspiracy=Théorie du complot
+item.ntm_q.flame_politics=Sujet politique
+item.ntm_q.flame_opinion=Opinion personnelle
+
+item.ntm_q.pellet_cluster=Amas d'explosifs
+item.ntm_q.pellet_buckshot=Amas de plomb
+item.ntm_q.powder_fire=Poudre de flamme
+item.ntm_q.powder_ice=Poudre cryogénique
+item.ntm_q.powder_poison=Poison en poudre
+item.ntm_q.pellet_gas=Cartouche de gaz toxiques
+item.ntm_q.magnetron=Magnetron
+item.ntm_q.powder_thermite=Thermite
+
+item.ntm_q.nuke_starter_kit=Kit de science atomique amateur
+item.ntm_q.nuke_commercially_kit=Kit de science atomique pour usage commercial
+item.ntm_q.nuke_advanced_kit=Kit avancée de science atomique
+item.ntm_q.gadget_kit=Kit du gadget
+item.ntm_q.boy_kit=Kit Little boy
+item.ntm_q.man_kit=Kit Fat Man
+item.ntm_q.mike_kit=Kit Ivy Mike
+item.ntm_q.tsar_kit=Kit Tsar Bomba
+item.ntm_q.fleija_kit=Kit F.L.E.I.J.A
+item.ntm_q.multi_kit=Kit de bombe polyvalente
+item.ntm_q.grenade_kit=Kit de grenade
+item.ntm_q.nuke_electric_kit=Kit de l'ingenieur electronique
+item.ntm_q.prototype_kit=Kit du prototypes
+item.ntm_q.missile_kit=Kit de missiles
+item.ntm_q.t45_kit=Kit d'armure T45
+item.ntm_q.euphemium_kit=Kit Euphemium
+
+block.ntm_q.waste_earth=Herbe morte
+block.ntm_q.waste_trinitite=Minerai de Trinitite
+block.ntm_q.waste_trinitite_red=Minerai de Trinitite rouge
+block.ntm_q.waste_log=Buche carbonisé
+block.ntm_q.waste_planks=Planches de bois carbonisées
+
+item.ntm_q.trinitite=Trinitite
+item.ntm_q.nuclear_waste=Déchets nucléaires
+item.ntm_q.scrap=féraille
+
+item.ntm_q.ingot_uranium_fuel=Lingot d'uranium
+item.ntm_q.ingot_plutonium_fuel=Lingot de carburant du plutonium
+item.ntm_q.ingot_mox_fuel=Lingot de combustible MOX
+item.ntm_q.ingot_schrabidium_fuel=Lingot de Schrabidium
+
+item.ntm_q.nugget_uranium_fuel=Pépite de combustible d'uranium
+item.ntm_q.nugget_plutonium_fuel=Pépite de combustible du plutonium
+item.ntm_q.nugget_mox_fuel=Pépite de combustible MOX
+item.ntm_q.nugget_schrabidium_fuel=Pépite de combustible de Schrabidium
+
+item.ntm_q.grenade_generic=Grenade
+item.ntm_q.grenade_strong=Grenade ameliorée
+item.ntm_q.grenade_frag=Grenade Frag
+item.ntm_q.grenade_fire=Grenade Frag incendiaire
+item.ntm_q.grenade_shrapnel=Grenade à fragmentation
+item.ntm_q.grenate_cats=Grenade à chats
+item.ntm_q.grenade_cluster=Grenade à fragmentation
+item.ntm_q.grenade_flare=Flare
+item.ntm_q.grenade_electric=Grenade à éclairs
+item.ntm_q.grenade_poison=Grenade empoisonnée
+item.ntm_q.grenade_gas=Grenade au gaz
+item.ntm_q.grenade_pulse=Grenade à impulsion
+item.ntm_q.grenade_plasma=Grenade à plasma
+item.ntm_q.grenade_tau=Grenade Tau
+item.ntm_q.grenade_schrabidium=Grenade de Schrabidium
+item.ntm_q.grenade_lemon=Lemon grenade
+item.ntm_q.grenade_gascan=Jerrican d'essence
+item.ntm_q.grenade_mk2=Mk 2 Grenade "Pineaple Ambasador"
+item.ntm_q.grenade_aschrab=Cellule d'antischrabidium jetable
+item.ntm_q.grenade_nuke=Grenade de forage Mark VI
+item.ntm_q.grenade_nuclear=Nuka Grenade
+item.ntm_q.grenade_zomg=Grenade d'annihilation d'énergie négative
+item.ntm_q.grenade_black_hole=Grenade à trou noir
+item.ntm_q.ullapool_caber=Caber Ullapool
+
+item.ntm_q.rod_uranium_fuel=Tige de combustible d'uranium
+item.ntm_q.rod_dual_uranium_fuel=Double tige à combustible d'Uranium
+item.ntm_q.rod_quad_uranium_fuel=Quadruple tige de combustible d'Uranium
+item.ntm_q.rod_plutonium_fuel=Tige à combustible du plutonium
+item.ntm_q.rod_dual_plutonium_fuel=Double tige de combustible du plutonium
+item.ntm_q.rod_quad_plutonium_fuel=Quadruple tige de combustible de plutonium
+item.ntm_q.rod_mox_fuel=Tige à combustible MOX
+item.ntm_q.rod_dual_mox_fuel=Double tige de combustible de MOX
+item.ntm_q.rod_quad_mox_fuel=Quadruple tige de combustible de MOX
+item.ntm_q.rod_schrabidium_fuel=Tige à combustible de Schrabidium
+item.ntm_q.rod_dual_schrabidium_fuel=Double tige de Schrabidium
+item.ntm_q.rod_quad_schrabidium_fuel=Quadruple tige de combustible de Schrabidium
+
+item.ntm_q.rod_water=Tige d'eau
+item.ntm_q.rod_dual_water=Double tige d'eau
+item.ntm_q.rod_quad_water=Quadruple tige d'eau
+
+item.ntm_q.rod_coolant=Cellule de liquide de refroidissement
+item.ntm_q.rod_dual_coolant=Cellule de liquide de refroidissement double
+item.ntm_q.rod_quad_coolant=Cellule de liquide de refroidissement quadruple
+
+item.ntm_q.rod_lithium=Tige de lithium
+item.ntm_q.rod_dual_lithium=Double tige de lithium
+item.ntm_q.rod_quad_lithium=Quadruple tige de tithium
+
+item.ntm_q.rod_tritium=Tige de tritium
+item.ntm_q.rod_dual_tritium=Double tige de tritium
+item.ntm_q.rod_quad_tritium=Quadruple tige de tritium
+
+item.ntm_q.levitation_unit=Manipulateur de gravite
+item.ntm_q.thermo_unit_empty=Unité de distribution thermique
+item.ntm_q.thermo_unit_endo=Unité de distribution endothermique
+item.ntm_q.thermo_unit_exo=Unité de distribution exothermique
+
+item.ntm_q.bomb_waffle=Gaufre de destruction massive
+item.ntm_q.schnitzel_vegan=Schnitzel végétalien
+item.ntm_q.apple_schrabidium=Pomme de Schrabidium
+item.ntm_q.cotton_candy=Barbe à papa radioactif
+item.ntm_q.tem_flakes=TEM FLAKES
+item.ntm_q.glowing_stew=Ragoût de champignons fluorescent
+item.ntm_q.lemon="lemon"
+item.ntm_q.definitelyfood=Absolument pas de la terre comestible
+
+block.ntm_q.frozen_grass=Herbe glacée
+block.ntm_q.frozen_dirt=Terre gelée
+block.ntm_q.frozen_log=Buche congelé
+block.ntm_q.frozen_planks=Planches congelées
+
+block.ntm_q.tape_recorder=Enregistreur
+block.ntm_q.steel_poles=Poteau d'acier
+block.ntm_q.pole_top=Antenne Haut
+block.ntm_q.pole_satellite_receiver=Récepteur satellite
+block.ntm_q.steel_wall=Mur d'acier
+block.ntm_q.steel_corner=Coin mural en acier
+block.ntm_q.steel_roof=Toit en acier plat
+block.ntm_q.steel_beam=Barre d'acier
+block.ntm_q.steel_scaffold=Échafaudage en acier
+
+item.ntm_q.gun_revolver_iron=Revolver simple
+item.ntm_q.gun_revolver=Revolver amélioré
+item.ntm_q.gun_revolver_gold=Revolver d'or
+item.ntm_q.gun_revolver_lead=Nuka Pistol
+item.ntm_q.gun_revolver_schrabidium=Revolver de Schrabidium
+item.ntm_q.gun_revolver_cursed=Revolver maudit
+item.ntm_q.gun_revolver_nightmare=Revolver cauchemardesque (original)
+item.ntm_q.gun_revolver_nightmare2=Revolver cauchemardesque (sombre)
+item.ntm_q.gun_revolver_pip=Lil' Pipsqueak
+item.ntm_q.gun_fatman=Catapulte nucléaire M42 "Fat Man"
+item.ntm_q.gun_mirv=Catapulte nucléaire M42 "MIRV experimental"
+item.ntm_q.gun_bf=Catapulte nucléaire M42_2 "Lanceur d'antimatière"
+item.ntm_q.gun_mp40=Mitraillette
+item.ntm_q.gun_uboinik=Uboinik
+item.ntm_q.gun_lever_action=Mare's Leg (original)
+item.ntm_q.gun_bolt_action=Bolt-Action de Rêve (Original)
+item.ntm_q.gun_lever_action_dark=Mare's Leg (foncé)
+item.ntm_q.gun_bolt_action_green=Bolt-Action de rêve (vert)
+item.ntm_q.gun_lever_action_sonata=Mare's Leg retournée
+item.ntm_q.gun_lever_action_sonata_2=§cSonata's Microphone§r
+item.ntm_q.gun_b92=§9B92 Energy Pistol§r
+item.ntm_q.gun_xvl1456=Prototype de Canon Tau XVL1456
+item.ntm_q.gun_osipr=Fusil à impulsion
+item.ntm_q.gun_immolator=L'immolator
+item.ntm_q.gun_cryolator=Le cryolator
+item.ntm_q.gun_mp=Mitrailleuse du pacifiste
+item.ntm_q.gun_zomg=Rayon d'annihilation alimenté par singularité "ZOMG Cannon"
+item.ntm_q.gun_emp=Rayon IEM
+item.ntm_q.gun_super_shotgun=Super shotgun
+item.ntm_q.gun_moist_nugget=Mosin-Nagant
+item.ntm_q.gun_revolver_inverted=Revolver retourné
+item.ntm_q.gun_jack=Marteau-piqueur
+item.ntm_q.gun_spark=Fusil à étincelle
+item.ntm_q.gun_hp=HPP Lazerjet
+item.ntm_q.gun_euthanasia=L'euthanasiste
+item.ntm_q.gun_defabricator=Le défabricateur
+item.ntm_q.gun_dampfmaschine=Cette arme n'est totalement pas une blague
+
+item.ntm_q.gun_revolver_iron_ammo=Balle
+item.ntm_q.gun_revolver_ammo=Balle en plomb
+item.ntm_q.gun_revolver_gold_ammo=Balle en or
+item.ntm_q.gun_revolver_lead_ammo=Balle nucléaire couverte de verre
+item.ntm_q.gun_revolver_schrabidium_ammo=Balle de Schrabidium
+item.ntm_q.gun_revolver_cursed_ammo=Balle d'acier
+item.ntm_q.gun_revolver_nightmare_ammo=Balle de cauchemar
+item.ntm_q.gun_revolver_nightmare2_ammo=Chevrotine laser
+item.ntm_q.gun_revolver_pip_ammo=Balle souiller
+item.ntm_q.gun_fatman_ammo=Mini Nuke
+item.ntm_q.gun_mirv_ammo=MIRV
+item.ntm_q.gun_bf_ammo=Mk.V Coque AMAT-Artillerie compacte - Type BF
+item.ntm_q.gun_mp40_ammo=Balle de mitraillette
+item.ntm_q.gun_uboinik_ammo=Chevrotine 12x70
+item.ntm_q.gun_lever_action_ammo=Chevrotine 12x74
+item.ntm_q.gun_bolt_action_ammo=Chevrotine 12x74
+item.ntm_q.gun_b92_ammo=§9B92 Cellule d'energie
+item.ntm_q.gun_xvl1456_ammo=Boîte d'uranium-235 appauvri
+item.ntm_q.gun_osipr_ammo=Boule d'impulsion d'énergie noir
+item.ntm_q.gun_osipr_ammo2=Balle de combine
+item.ntm_q.gun_immolator_ammo=Carburant de l'immolateur
+item.ntm_q.gun_cryolator_ammo=Liquide Cryogénique
+item.ntm_q.gun_mp_ammo=Petite balle sans propulsuer
+item.ntm_q.gun_emp_ammo=Cellule d'énergie
+item.ntm_q.gun_jack_ammo=Quadruple chevrotine
+item.ntm_q.gun_spark_ammo=Cartouche électromagnétique
+item.ntm_q.gun_hp_ammo=Cartouche d'encre
+item.ntm_q.gun_euthanasia_ammo=Seringue
+item.ntm_q.gun_defabricator_ammo=Cellule d'énergie défabricatrice
+
+item.ntm_q.weaponized_starblaster_cell=§cRigged Star Blaster Energy Cell§r
+
+item.ntm_q.turret_light_ammo=Boîte de munitions de tourelle MG
+item.ntm_q.turret_heavy_ammo=Munition de tourelle MG lourde
+item.ntm_q.turret_rocket_ammo=Munition de fusil 2x4
+item.ntm_q.turret_flamer_ammo=Réservoirs de carburant de tourelle lance flame
+item.ntm_q.turret_tau_ammo=Munitions d'uranium de tourelle Tau
+item.ntm_q.turret_spitfire_ammo=AA-Shell
+item.ntm_q.turret_cwis_ammo=Tambour de munitions CIWS 20mm
+item.ntm_q.turret_cheapo_ammo=Munition de la tourelle Cheapo 6x24
+
+item.ntm_q.clip_revolver_iron=Boîte de balle en fer
+item.ntm_q.clip_revolver=Boîte de balle de .357
+item.ntm_q.clip_revolver_gold=Petit coffre de balles d'or
+item.ntm_q.clip_revolver_schrabidium=Conteneur de munitions de Schrabidium
+item.ntm_q.clip_rpg=Conteneur à roquettes
+item.ntm_q.clip_xvl1456=Grande boite isotopique
+item.ntm_q.clip_osipr=Chargeur d'AR2
+item.ntm_q.clip_immolator=Réservoir de carburant de l'immolator
+item.ntm_q.clip_cryolator=Réservoir de carburant du Cryolator
+item.ntm_q.clip_revolver_lead=Boîte de balle nucléaires
+item.ntm_q.clip_revolver_cursed=Chargeur militaire standard de Britania
+item.ntm_q.clip_fatman=Paquets de six Mini Nukes
+item.ntm_q.clip_mirv=Pack trois-en-un de mini-mirs
+item.ntm_q.clip_bf=Double paquet de chevrotine BF
+item.ntm_q.clip_mp=Chargeur de fusil d'assaut militaire de Britania
+item.ntm_q.clip_mp40=9mm SMG Magazine
+item.ntm_q.clip_uboinik=Boîte de chevrotine de 12x70
+item.ntm_q.clip_lever_action=Boîte de chevrotine de 12x74
+item.ntm_q.clip_bolt_action=Boîte de chevrotine 12x74
+item.ntm_q.clip_emp=Petit paquet de cellules d'énergie
+item.ntm_q.clip_revolver_nightmare=Sac de balles
+item.ntm_q.clip_revolver_nightmare2=Ceinture de balles laser
+item.ntm_q.clip_revolver_pip=Super-chargeur avec des balles contaminer
+item.ntm_q.clip_stinger=Paquet de roquettes Stinger
+item.ntm_q.clip_jack=Boîte de Quadruple chevrotine de 12x70
+item.ntm_q.clip_spark=Grande cartouche électromagnetique
+item.ntm_q.clip_hp=Réservoirs d'encre
+item.ntm_q.clip_euthanasia=Trousse de dernier secours
+item.ntm_q.clip_defabricator=Ceinture avec cellules d'energie Defabricator
+
+item.ntm_q.ammo_container=Conteneur de munitions
+
+block.ntm_q.block_schrabidium=Bloc de Schrabidium
+item.ntm_q.plate_gold=Plaque d'or
+
+item.ntm_q.syringe_empty=Seringue vide
+item.ntm_q.syringe_antidote=Antidote
+item.ntm_q.syringe_poison=Injection toxique
+item.ntm_q.syringe_awesome=AWESOME!
+item.ntm_q.syringe_metal_empty=Seringue en métal
+item.ntm_q.syringe_metal_stimpak=Stimpak
+item.ntm_q.syringe_metal_medx=Med-X
+item.ntm_q.syringe_metal_psycho=Psycho
+item.ntm_q.pill_iodine=Pilule d'iode
+item.ntm_q.plan_c=Plan C
+item.ntm_q.med_ipecac=Sirop Ipecac
+item.ntm_q.med_ptsd=Médicament PTSD
+item.ntm_q.med_schiziphrenia=Médicament contre la schizophrénie
+
+item.ntm_q.stealth_boy=Module de furtiviter
+
+entity.hbm.entity_bullet.name=Balle
+entity.hbm.entity_rocket.name=Roquettes
+entity.hbm.entity_schrabnel.name=Shrapnel
+entity.hbm.entity_mob_nuclear_creeper.name=Creeper nucléaire
+entity.hbm.entity_mob_hunter_chopper.name=Hélicoptère de chasse
+entity.hbm.entity_cyber_crab.name=Cyber-crabe
+
+item.ntm_q.cap_aluminium=Capuchon en aluminium
+item.ntm_q.hull_small_steel=Petite coque en acier
+item.ntm_q.hull_small_aluminium=Petite coque en aluminium
+item.ntm_q.hull_big_steel=Grande coque en acier
+item.ntm_q.hull_big_aluminium=Grande coque en aluminium
+item.ntm_q.hull_big_titanium=Gande coque en titane
+item.ntm_q.fins_flat=Ailettes en acier
+item.ntm_q.fins_small_steel=Petites ailettes en acier
+item.ntm_q.fins_big_steel=Grandes ailettes en acier
+item.ntm_q.fins_tri_steel=Grandes ailettes en acier
+item.ntm_q.fins_quad_titanium=Petites ailettes en titane
+item.ntm_q.sphere_steel=Sphère d'acier
+item.ntm_q.pedestal_steel=Piédestal en acier
+item.ntm_q.dysfunctional_reactor=Reacteur nuclaire dysfonctionnel
+
+item.ntm_q.rotor_steel=Grand rotor en acier
+item.ntm_q.generator_steel=Corps du generateur
+item.ntm_q.blade_titanium=Lame en titane
+item.ntm_q.turbine_titanium=Turbine à vapeur en titane
+item.ntm_q.generator_front=Face avant du générateur
+item.ntm_q.blade_tungsten=Lame renforcée de tungstène
+item.ntm_q.turbine_tungsten=Lames de Turbofan renforcée
+
+item.ntm_q.combine_scrap=Ferraille CMB
+item.ntm_q.chopper_head=Cockpit d'hélicoptère
+item.ntm_q.chopper_gun=Emplacement d'armes
+item.ntm_q.chopper_torso=Corps d'hélicoptère
+item.ntm_q.chopper_tail=Queue d'hélicoptère
+item.ntm_q.chopper_wing=Aile d'hélicoptère
+item.ntm_q.chopper_blades=Lames de rotor d'hélicoptère
+
+item.ntm_q.igniter=Allumeur
+item.ntm_q.watch=Montre de poche brisée
+item.ntm_q.apple_euphemium=Pomme d'Euphemium
+item.ntm_q.ingot_euphemium=Lingot d'euphemium
+item.ntm_q.nugget_euphemium=Pépite d'Euphemium
+item.ntm_q.rod_quad_euphemium=Tige de carburant au Schrabidium
+item.ntm_q.plate_euphemium=Plaque d'euphemium
+item.ntm_q.plate_dineutronium=Plaque de dineutronium
+item.ntm_q.plate_desh=Plaque de desh
+
+item.ntm_q.euphemium_helmet=Casque d'Euphemium
+item.ntm_q.euphemium_plate=Plastron d'Euphemium
+item.ntm_q.euphemium_legs=Jambières d'Euphemium
+item.ntm_q.euphemium_boots=Bottes d'Euphemiums
+
+item.ntm_q.schrabidium_helmet=Casque de Schrabidium
+item.ntm_q.schrabidium_plate=Plastron de Schrabidium
+item.ntm_q.schrabidium_legs=Jambières de Schrabidium
+item.ntm_q.schrabidium_boots=Bottes de schrabidium
+item.ntm_q.schrabidium_sword=Épée de Schrabidium
+item.ntm_q.schrabidium_pickaxe=Pioche de Schrabidium
+item.ntm_q.schrabidium_axe=Hache de Schrabidium
+item.ntm_q.schrabidium_shovel=Pelle de schrabidium
+item.ntm_q.schrabidium_hoe=Houe de Schrabidium
+
+item.ntm_q.jetpack_boost=Boostpack
+item.ntm_q.jetpack_fly=Jetpack
+item.ntm_q.jetpack_break=Breakpack
+item.ntm_q.jetpack_vector=Jetpack vectoriel
+
+item.ntm_q.chainsaw=Tronçonneuse
+item.ntm_q.crowbar=Dispositif d'ouverture de caisse Mk.V "Pied de biche"
+
+item.ntm_q.mask_of_infamy=Masque d'infamie
+
+block.ntm_q.det_cord=Det cord
+block.ntm_q.det_charge=Charge explosive
+block.ntm_q.red_barrel=Baril explosif
+block.ntm_q.yellow_barrel=Baril radioactif
+
+item.ntm_q.designator=Désignateur à courte portée
+item.ntm_q.designator_range=Désignateur à longue portée
+item.ntm_q.designator_manual=Désignateur manuel
+item.ntm_q.missile_assembly=Petit assemblage de missile
+item.ntm_q.missile_generic=Missile explosif Tier1
+item.ntm_q.missile_anti_ballistic=Missile anti-balistique (WIP)
+item.ntm_q.missile_incendiary=Missile incendiaire Tier1
+item.ntm_q.missile_cluster=Missile à sous munitions Tier1
+item.ntm_q.missile_buster=Bunker buster Tier1
+item.ntm_q.missile_strong=Missile explosif Tier2
+item.ntm_q.missile_incendiary_strong=Missile incendiaire Tier2
+item.ntm_q.missile_cluster_strong=Missile à sous munitions Tier2
+item.ntm_q.missile_buster_strong=Bunker buster Tier2
+item.ntm_q.missile_burst=Missile du pardon
+item.ntm_q.missile_inferno=Missile Inferno GRN Mk.II
+item.ntm_q.missile_rain=Bomblet Rain
+item.ntm_q.missile_drill=Le craqueleur de béton
+item.ntm_q.missile_nuclear=Missile nucléaire
+item.ntm_q.missile_nuclear_cluster=Missile nucléaire MIRV
+item.ntm_q.missile_endo=Missile endothermique
+item.ntm_q.missile_exo=Missile exothermique
+item.ntm_q.missile_doomsday=Doomsday Missile
+item.ntm_q.missile_taint=Missile's contaminer
+item.ntm_q.missile_micro=Missile micro-nucleaire
+
+item.ntm_q.hazmat_helmet=Casque de combinaison Hazmat
+item.ntm_q.hazmat_plate=Plastron de combinaison Hazmat
+item.ntm_q.hazmat_legs=Jambières de combinaison Hazmat
+item.ntm_q.hazmat_boots=Bottes de combinaison Hazmat
+item.ntm_q.hazmat_paa_helmet=Casque de combinaison de combat hazmat
+item.ntm_q.hazmat_paa_plate=Plastron de combat Hazmat PaA
+item.ntm_q.hazmat_paa_legs=Jambieres de combinaison de combat hazmat
+item.ntm_q.hazmat_paa_boots=Bottes de combinaison de combat hazmat
+item.ntm_q.asbestos_helmet=Casque ignifuger
+item.ntm_q.asbestos_plate=Plastron ignifuger
+item.ntm_q.asbestos_legs=Jambières ignifuger
+item.ntm_q.asbestos_boots=Bottes ignifuger
+
+item.ntm_q.paa_plate=Plastron de protection PaA
+item.ntm_q.paa_legs=Jambieres de protection PAA
+item.ntm_q.paa_boots=Bottes de protection PaA "good ol' shoes"
+
+item.ntm_q.goggles=Lunettes de protection
+item.ntm_q.gas_mask=Masque à gaz
+item.ntm_q.oxy_mask=Masque à oxygène
+item.ntm_q.t45_helmet=Casque d'armure T45
+item.ntm_q.t45_plate=Plastron d'armure T45
+item.ntm_q.t45_legs=Jambieres d'armure T45
+item.ntm_q.t45_boots=Bottes d'armure T45
+
+block.ntm_q.mush=Champignon fluorescent
+block.ntm_q.waste_mycelium=Mycélium fluorescent
+
+item.ntm_q.warhead_generic_small=Petite ogive
+item.ntm_q.warhead_generic_medium=Ogive moyen
+item.ntm_q.warhead_generic_large=Grande ogive
+item.ntm_q.warhead_incendiary_small=Petite ogive incendiaire
+item.ntm_q.warhead_incendiary_medium=Ogive incendiere moyenne
+item.ntm_q.warhead_incendiary_large=Grande ogive incendiaire
+item.ntm_q.warhead_cluster_small=Petite ogive à sous munitions
+item.ntm_q.warhead_cluster_medium=Ogive à sous munitions moyenne
+item.ntm_q.warhead_cluster_large=Grande ogive à sous munitions
+item.ntm_q.warhead_buster_small=Petite ogive de buse de bunker
+item.ntm_q.warhead_buster_medium=Ogive moyenne de Buster Buster
+item.ntm_q.warhead_buster_large=Grande ogive de Bunker Buster
+item.ntm_q.warhead_nuclear=Ogive nucléaire
+item.ntm_q.warhead_mirvlet=MIRV
+item.ntm_q.warhead_mirv=Ogive de MIRV
+item.ntm_q.warhead_thermo_endo=Ogive endothermique
+item.ntm_q.warhead_thermo_exo=Ogive exothermique
+item.ntm_q.fuel_tank_small=Petit réservoir de carburant
+item.ntm_q.fuel_tank_medium=Réservoir de carburant moyen
+item.ntm_q.fuel_tank_large=Grand réservoir de carburant
+item.ntm_q.thruster_small=Petit propulseur
+item.ntm_q.thruster_medium=Propulseur moyen
+item.ntm_q.thruster_large=Grand propulseur
+
+item.ntm_q.wand_k=Baguette de construction
+item.ntm_q.wand_s=Baguette de structure
+item.ntm_q.wand_d=Baguette de débogage
+
+item.ntm_q.screwdriver=Tournevis
+item.ntm_q.overfuse=Overfuse
+
+item.ntm_q.steel_helmet=Casque en acier
+item.ntm_q.steel_plate=Plastron en acier
+item.ntm_q.steel_legs=Jambieres en acier
+item.ntm_q.steel_boots=Bottes en acier
+item.ntm_q.titanium_helmet=Casque en titane
+item.ntm_q.titanium_plate=Plastron en titane
+item.ntm_q.titanium_legs=Jambieres en titane
+item.ntm_q.titanium_boots=Bottes en titane
+item.ntm_q.alloy_helmet=Casque en alliage avancée
+item.ntm_q.alloy_plate=Plastron en alliage avancée
+item.ntm_q.alloy_legs=Jambières en alliage avancée
+item.ntm_q.alloy_boots=Bottes en alliage avancée
+item.ntm_q.cmb_helmet=Casque en acier CMB
+item.ntm_q.cmb_plate=Plastron en acier CMB
+item.ntm_q.cmb_legs=Jambières en acier CMB
+item.ntm_q.cmb_boots=Bottes en acier CMB
+
+item.ntm_q.steel_sword=Epée en acier
+item.ntm_q.steel_pickaxe=Pioche en acier
+item.ntm_q.steel_axe=Hache en acier
+item.ntm_q.steel_shovel=Pelle en acier
+item.ntm_q.steel_hoe=Houe en acier
+item.ntm_q.titanium_sword=Épée de titane
+item.ntm_q.titanium_pickaxe=Pioche en titane
+item.ntm_q.titanium_axe=Hache en titane
+item.ntm_q.titanium_shovel=Pelle en titane
+item.ntm_q.titanium_hoe=Houe en titane
+item.ntm_q.alloy_sword=Épée en alliage avancée
+item.ntm_q.alloy_pickaxe=Pioche en alliage avancée
+item.ntm_q.alloy_axe=Hache en alliage avancée
+item.ntm_q.alloy_shovel=Pelle en alliage avancée
+item.ntm_q.alloy_hoe=Houe en alliage avancée
+item.ntm_q.cmb_sword=Épée en acier CMB
+item.ntm_q.cmb_pickaxe=Pioche en acier CMB
+item.ntm_q.cmb_axe=Hache en acier CMB
+item.ntm_q.cmb_shovel=Pelle en acier CMB
+item.ntm_q.cmb_hoe=Houe en acier CMB
+item.ntm_q.elec_sword=Stunstick
+item.ntm_q.elec_pickaxe=Perceuse à percussion
+item.ntm_q.elec_axe=Scie à chaîne électrique
+item.ntm_q.elec_shovel=Pelle en spirale
+item.ntm_q.desh_sword=Épée du travailleur
+item.ntm_q.desh_pickaxe=Pioche du travailleur
+item.ntm_q.desh_axe=Hache du travailleur
+item.ntm_q.desh_shovel=Pelle du travailleur
+item.ntm_q.desh_hoe=Houe du travailleur
+
+block.ntm_q.red_cable=Câble en cuivre rouge
+
+block.ntm_q.block_meteor=Bloc de météorites
+block.ntm_q.block_meteor_broken=Bloc de météorite cassé
+block.ntm_q.block_meteor_cobble=Pierre de météorites
+block.ntm_q.block_meteor_molten=Pierre météorite chaude
+block.ntm_q.block_meteor_treasure=Bloc au trésors de météorites
+
+item.ntm_q.cape_radiation=Cape (rayonnement)
+item.ntm_q.cape_gasmask=Cape (masque à gaz)
+item.ntm_q.cape_schrabidium=Cape (Schrabidic)
+item.ntm_q.cape_hbm=Cape de Hbm
+item.ntm_q.cape_dafnik=Cape de Dafnik
+item.ntm_q.cape_lpkukin=Cape de LPkukin
+item.ntm_q.cape_vertice=Cape de Lord Vertice
+item.ntm_q.cape_codered_=cape de codered_
+
+block.ntm_q.machine_converter_he_rf=Convertisseur HE vers RF
+block.ntm_q.machine_converter_rf_he=Convertisseur RF vers HE
+block.ntm_q.machine_transformer=Transformateur
+
+item.ntm_q.schrabidium_hammer=Marteau de Schrabidium
+item.ntm_q.shimmer_sledge=Masse scintillante
+item.ntm_q.shimmer_axe=Hache scintillante
+item.ntm_q.euphemium_stopper=Stopper
+item.ntm_q.matchstick=Allumettes
+item.ntm_q.remote=Télécomande cassé
+
+item.ntm_q.shimmer_head=Tête de marteau lourd
+item.ntm_q.shimmer_axe_head=Tête de hache lourde
+item.ntm_q.shimmer_handle=Poignée en polymère renforcé
+
+item.ntm_q.redcoil_capacitor=Condenseur Redcoil
+item.ntm_q.detonator=Détonateur
+item.ntm_q.crate_caller=Demandeur de ravitaillement
+item.ntm_q.meteor_remote=Livreur de météorite
+
+item.ntm_q.ingot_hes=Lingot de carburant au Schrabidium hautement enrichi
+item.ntm_q.ingot_les=Lingot de carburant au Schrabidium faiblement enrichi
+item.ntm_q.nugget_hes=Pépite de carburant au Schrabidium hautement enrichi
+item.ntm_q.nugget_les=Pépite de carburant au Schrabidium enrichi faible
+
+item.ntm_q.pellet_schrabidium=Pastille de Schrabidium Watz
+item.ntm_q.pellet_hes=Pastille de HES
+item.ntm_q.pellet_mes=Pastille de MES
+item.ntm_q.pellet_les=Pastille de LES
+item.ntm_q.pellet_beryllium=Pastille de beryllium
+item.ntm_q.pellet_neptunium=Pastille de neptunium
+item.ntm_q.pellet_lead=Pastille de plomb
+item.ntm_q.pellet_advanced=Améliorateur de performance Watz avancée
+
+item.ntm_q.titanium_filter=Filtre en titane
+
+block.ntm_q.mud_block=Boue vénéneuse
+fluid.mud_fluid=Boue vénéneuse
+item.ntm_q.bucket_mud=Seau de boue vénéneuse
+block.ntm_q.acid_block=Acide
+fluid.acid_fluid=Acide
+item.ntm_q.bucket_acid=Seau d'acide
+block.ntm_q.toxic_block=Liquide vert stéréotype
+fluid.toxic_fluid=Liquide vert stéréotype
+item.ntm_q.bucket_toxic=Seau de liquide vert stéréotype
+item.ntm_q.tank_waste_0=Conteneur de boue
+item.ntm_q.tank_waste_1=Conteneur de boue
+item.ntm_q.tank_waste_2=Conteneur de boue
+item.ntm_q.tank_waste_3=Conteneur de boue
+item.ntm_q.tank_waste_4=Conteneur de boue
+item.ntm_q.tank_waste_5=Conteneur de boue
+item.ntm_q.tank_waste_6=Conteneur de boue
+item.ntm_q.tank_waste_7=Conteneur de boue
+item.ntm_q.tank_waste_8=Conteneur de boue
+
+item.ntm_q.can_empty=Canette vide
+item.ntm_q.can_smart=Boisson énergétique 'Smart'
+item.ntm_q.can_creature=Boisson énergétique 'Creature'
+item.ntm_q.can_redbomb=Boisson énergétique 'Red Bomb'
+item.ntm_q.can_mrsugar=Boisson douce 'Dr. Sugar'
+item.ntm_q.can_overcharge=Super chargés Delirium XT
+item.ntm_q.can_luna=Black Mesa Luna - Dark Cola
+item.ntm_q.bottle_empty=Bouteille en forme de bombe vide
+item.ntm_q.bottle_nuka=Bouteille de Nuka Cola
+item.ntm_q.bottle_cherry=Bouteille de Nuka Cherry
+item.ntm_q.bottle_quantum=Bouteille de Nuka Cola Quantum
+item.ntm_q.bottle_sparkle=Bouteille de S~Cola
+item.ntm_q.bottle2_empty=Bouteille vide
+item.ntm_q.bottle2_korl=Korl
+item.ntm_q.bottle2_fritz=Fritz Cola
+item.ntm_q.bottle2_korl_special=The First Korl
+item.ntm_q.bottle2_fritz_special=The First Fritz Cola
+item.ntm_q.chocolate_milk=Lait chocolaté
+item.ntm_q.cap_nuka=Capsule de Nuka Cola
+item.ntm_q.cap_quantum=Capsule de Nuka Cola Quantum
+item.ntm_q.cap_sparkle=Capsule de S~Cola
+item.ntm_q.cap_korl=Capsule de Korl
+item.ntm_q.cap_fritz=Capsule de Fritz Cola
+item.ntm_q.ring_pull=Capsule de canette
+
+item.ntm_q.bottle_opener=Ouvre-bouteille artisanal de Hbm
+
+item.ntm_q.blades_aluminium=Lames de broyeur en aluminium
+item.ntm_q.blades_gold=Lames de broyeur en or
+item.ntm_q.blades_iron=Lames de broyeur en fer
+item.ntm_q.blades_steel=Lames de broyeur en acier
+item.ntm_q.blades_titanium=Lames de broyeur en titane
+item.ntm_q.blades_advanced_alloy=Lames de broyeur avancées
+item.ntm_q.blades_combine_steel=Lames de broyeur en acier CMB
+item.ntm_q.blades_schrabidium=Lames de broyeur en schrabidium
+
+item.ntm_q.stamp_stone_flat=Moule plat (Pierre)
+item.ntm_q.stamp_stone_plate=Moule de plaque (Pierre)
+item.ntm_q.stamp_stone_wire=Moule de fil (pierre)
+item.ntm_q.stamp_stone_circuit=Moule de circuit (Pierre)
+item.ntm_q.stamp_iron_flat=Moule plat (fer)
+item.ntm_q.stamp_iron_plate=Moule de plaque (fer)
+item.ntm_q.stamp_iron_wire=Moule de fer (fer)
+item.ntm_q.stamp_iron_circuit=Moule de circuit (fer)
+item.ntm_q.stamp_steel_flat=Moule plat (acier)
+item.ntm_q.stamp_steel_plate=Moule de plaque (acier)
+item.ntm_q.stamp_steel_wire=Moule de fil (acier)
+item.ntm_q.stamp_steel_circuit=Moule de circuit (acier)
+item.ntm_q.stamp_titanium_flat=Moule plat (titane)
+item.ntm_q.stamp_titanium_plate=Moule de plaque (titane)
+item.ntm_q.stamp_titanium_wire=Moule de fil (titane)
+item.ntm_q.stamp_titanium_circuit=Moule de circuit (titane)
+item.ntm_q.stamp_obsidian_flat=Moule plat (obsidienne)
+item.ntm_q.stamp_obsidian_plate=Moule de plaque (obsidienne)
+item.ntm_q.stamp_obsidian_wire=Moule de fil (obsidienne)
+item.ntm_q.stamp_obsidian_circuit=Moule de circuit (obsidienne)
+item.ntm_q.stamp_schrabidium_flat=Moule plat (Schrabidium)
+item.ntm_q.stamp_schrabidium_plate=Moule de plaque (Schrabidium)
+item.ntm_q.stamp_schrabidium_wire=Moule de fil (Schrabidium)
+item.ntm_q.stamp_schrabidium_circuit=Moule de circuit (Schrabidium)
+
+item.ntm_q.part_lithium=Boîte de poussière de lithium
+item.ntm_q.part_beryllium=Boîte de poussière de béryllium
+item.ntm_q.part_carbon=Boîte de poussière de carbone
+item.ntm_q.part_copper=Boîte de poussière de cuivre
+item.ntm_q.part_plutonium=Boîte de poussière de plutonium
+
+item.ntm_q.rune_blank=Matrice de catalyseur vide
+item.ntm_q.rune_isa=Matrice de catalyseur cool
+item.ntm_q.rune_dagaz=Matrice de catalyseur équilibrée
+item.ntm_q.rune_hagalaz=Matrice de catalyseur grossier
+item.ntm_q.rune_jera=Matrice de catalyseur multiplicatif
+item.ntm_q.rune_thurisaz=Matrice de catalyseur additif
+
+item.ntm_q.ams_catalyst_blank=Catalyseur de reaction vide
+item.ntm_q.ams_catalyst_aluminium=Catalyseur de reaction en aluminium
+item.ntm_q.ams_catalyst_beryllium=Catalyseur de reaction en beryllium
+item.ntm_q.ams_catalyst_caesium=Catalyseur de reaction en Caeseium
+item.ntm_q.ams_catalyst_cerium=Catalyseur de reaction en cérium
+item.ntm_q.ams_catalyst_cobalt=Catalyseur de reaction en cobalt
+item.ntm_q.ams_catalyst_copper=Catalyseur de reaction en cuivre
+item.ntm_q.ams_catalyst_euphemium=Catalyseur de reaction en Euphemium
+item.ntm_q.ams_catalyst_iron=Catalyseur de reaction en fer
+item.ntm_q.ams_catalyst_lithium=Catalyseur de reaction en lithium
+item.ntm_q.ams_catalyst_niobium=Catalyseur de reaction en niobium
+item.ntm_q.ams_catalyst_strontium=Catalyseur de reaction en strontium
+item.ntm_q.ams_catalyst_thorium=Catalyseur de reaction en thorium
+item.ntm_q.ams_catalyst_tungsten=Catalyseur de reaction en tungstene
+item.ntm_q.ams_catalyst_schrabidium=Catalyseur de reaction en Schrabidium
+item.ntm_q.ams_catalyst_dineutronium=Catalyseur de reaction en dineutronium
+
+item.ntm_q.ams_focus_blank=Focus du stabilisateur vide
+item.ntm_q.ams_focus_limiter=Focus de limitation du stabilisateur
+item.ntm_q.ams_focus_booster=Focus d'accélération du stabilisateur
+
+item.ntm_q.ams_muzzle=Ray-Emission Muzzle
+
+item.ntm_q.ams_core_sing=Singularité vibrante (AMS Core)
+item.ntm_q.ams_core_wormhole=Minuscule troue de verre (noyau AMS)
+item.ntm_q.ams_core_eyeofharmony=Œil d'harmonie (AMS Core)
+item.ntm_q.ams_core_thingy=Thingy (AMS Core)
+
+item.ntm_q.crystal_energy=Cristal d'énergie
+item.ntm_q.pellet_coolant=Pastille de liquide de refroidissement
+
+item.ntm_q.linker=Telelinker
+item.ntm_q.oil_detector=Détecteur de réserve de pétrole
+item.ntm_q.geiger_counter=Compteur Geiger
+item.ntm_q.survey_scanner=Scanner d'investigation
+
+item.ntm_q.thermo_element=Elément thermoélectrique
+item.ntm_q.limiter=Limiteur du générateur
+
+item.ntm_q.multitool_dig=Poing de puissance (griffe de minage)
+item.ntm_q.multitool_silk=Poing de puissance (griffe de minage toucher de soie)
+item.ntm_q.multitool_ext=Poing de puissance (extracteur de minerai)
+item.ntm_q.multitool_miner=Poing de puissance (Laser de minage)
+item.ntm_q.multitool_hit=Poing de puissance (poing)
+item.ntm_q.multitool_beam=Poing de puissance (Zapper)
+item.ntm_q.multitool_sky=Poing de puissance (Crack the Sky)
+item.ntm_q.multitool_mega=Poing de puissance (Super Punch)
+item.ntm_q.multitool_joule=Poing de puissance (Giga Joule)
+item.ntm_q.multitool_decon=Poing de puissance (décontaminateur)
+
+item.ntm_q.australium_iii=Mark III Life Extender
+item.ntm_q.australium_iv=Mark IV Life Extender
+item.ntm_q.australium_v=Mark V Life Extender
+
+item.ntm_q.weapon_saw=Homicide assisté par le docteur
+item.ntm_q.weapon_bat=Défaut de Richard
+item.ntm_q.weapon_bat_nail=Le cliché
+item.ntm_q.weapon_golf_club=Club russe de Mobster's
+item.ntm_q.weapon_pipe_rusty=Ajusteur d'attitude
+item.ntm_q.weapon_pipe_lead=Le remplaçant manuel
+item.ntm_q.reer_graar=Le reer Graar
+
+item.ntm_q.letter=Courrier express
+item.ntm_q.polaroid=Le Polaroid
+item.ntm_q.glitch=Glitch
+item.ntm_q.book_secret=3-596-50802-9
+item.ntm_q.burnt_bark=Écorce brûlée
+
+item.ntm_q.crystal_horn=Corne de cristal
+item.ntm_q.crystal_charred=Cristal calciné
+item.ntm_q.ingot_lanthanium=Lingot de lanthanium semi-stable
+item.ntm_q.ingot_actinium=Lingot d'actinium semi-stable
+
+block.ntm_q.dummy_block=Bloc factice
+block.ntm_q.dummy_port=Bloc factice (port d''electricité)
+
+item.ntm_q.hélicoptère=Hélicoptère
+
+item.ntm_q.nothing=Rien
+
+block.ntm_q.crystal_virus=Cristal sombre
+block.ntm_q.crystal_hardened=Cristal sombre durci
+block.ntm_q.crystal_pulsar=Cristal pulsant
+
+block.ntm_q.taint=Taint
+
+block.ntm_q.cheater_virus=Euphemium gélifié
+block.ntm_q.cheater_virus_seed=Bloc de schrabide Euphemium instable

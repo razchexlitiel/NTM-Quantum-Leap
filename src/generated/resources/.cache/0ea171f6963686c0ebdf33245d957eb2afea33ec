@@ -1,0 +1,13 @@
+// 1.21.1	2026-09-20T19:10:28.880149	Block States: ntm_q
+f846a702a7fc1bbdb66e2c8f4e2e5e4240a75462 assets/ntm_q/blockstates/asphalt.json
+6e99fc2487885efdd02fa4e5daa4868748f8230e assets/ntm_q/blockstates/concrete.json
+6d9bcfedb6e3c9822297e67566b861d21b6029eb assets/ntm_q/blockstates/concrete_asbestos.json
+c79179c749189a04b8b7a4789b41d7e2405388c7 assets/ntm_q/blockstates/glass_boron.json
+1bc9ec1e1402cc23fa545e334aa845fc33d2a21a assets/ntm_q/models/block/asphalt.json
+3b79ba5b25cd1999f44f4dc2ef95751a9c0b17e2 assets/ntm_q/models/block/concrete.json
+ad6ad7a39402f355a4a1959bfab3e2a0191d8a29 assets/ntm_q/models/block/concrete_asbestos.json
+4f3d0c6d6b8c522dccc2988260d4bf843ae911af assets/ntm_q/models/block/glass_boron.json
+f417a762b489a10e84c2e1175790c27f7f88e09a assets/ntm_q/models/item/asphalt.json
+cab3098c6a7c05a6df9718def12e9cf54caaae6c assets/ntm_q/models/item/concrete.json
+6dc0eeca0cefccd2993ea96a249b02663dca5c2c assets/ntm_q/models/item/concrete_asbestos.json
+146a33d893c0c410d93868327f7f88340b925327 assets/ntm_q/models/item/glass_boron.json

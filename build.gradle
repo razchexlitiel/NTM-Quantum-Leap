@@ -112,6 +112,21 @@ repositories {
     // Put repositories for dependencies here
     // ForgeGradle automatically adds the Forge maven and Maven Central for you
 
+    // Official JEI maven (mezz.jei group)
+    maven {
+        name = 'Jareds maven'
+        url = 'https://maven.blamejared.com/'
+    }
+
+    // Modrinth maven for helper mods (Xaero's Minimap/World Map, WTHIT, bad packets)
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
+        content {
+            includeGroup 'maven.modrinth'
+        }
+    }
+
     // If you have mod jar dependencies in ./libs, you can declare them as a repository like so.
     // See https://docs.gradle.org/current/userguide/declaring_repositories.html#sub:flat_dir_resolver
     // flatDir {
@@ -127,11 +142,16 @@ dependencies {
     // then special handling is done to allow a setup of a vanilla dependency without the use of an external repository.
     minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
 
-    // Example mod dependency with JEI
-    // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
-    // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"
-    // compileOnly "mezz.jei:jei-${mc_version}-forge-api:${jei_version}"
-    // runtimeOnly "mezz.jei:jei-${mc_version}-forge:${jei_version}"
+    // JEI 1.21.1: API for compile time, full jar at runtime
+    compileOnly "mezz.jei:jei-1.21.1-common-api:19.57.0.445"
+    compileOnly "mezz.jei:jei-1.21.1-forge-api:19.57.0.445"
+    runtimeOnly fg.deobf("mezz.jei:jei-1.21.1-forge:19.57.0.445")
+
+    // Dev helper mods (runtime only): Xaero's Minimap & World Map, WTHIT (WAILA) + bad packets lib
+    runtimeOnly fg.deobf("maven.modrinth:xaeros-minimap:forge-1.21.1-26.5.0")
+    runtimeOnly fg.deobf("maven.modrinth:xaeros-world-map:forge-1.21.1-1.46.0")
+    runtimeOnly fg.deobf("maven.modrinth:wthit:forge-12.10.2")
+    runtimeOnly fg.deobf("maven.modrinth:badpackets:forge-0.8.2")
 
     // Example mod dependency using a mod jar from ./libs with a flat dir repository
     // This maps to ./libs/coolmod-${mc_version}-${coolmod_version}.jar
