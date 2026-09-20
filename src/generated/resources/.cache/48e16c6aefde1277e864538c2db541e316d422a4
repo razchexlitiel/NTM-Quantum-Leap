@@ -1,0 +1,6 @@
+// 1.21.1	2026-09-20T23:39:41.4008524	Tags for minecraft:block mod id ntm_q
+35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/mineable/axe.json
+1a1d073225ab6f5ca4d39e52a199db3ba72271db data/minecraft/tags/block/mineable/pickaxe.json
+f61d42b53b1bdffdccc9fd5ce75d0fc6325f03ba data/minecraft/tags/block/needs_diamond_tool.json
+fc0db27868eca52e5aa169fec8ed50bee98a160e data/minecraft/tags/block/needs_iron_tool.json
+ea029dba449c0bf0608848cbf6b3e34993ab87e6 data/minecraft/tags/block/needs_stone_tool.json

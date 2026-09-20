@@ -35,6 +35,24 @@ public class ModBlockStateProvider extends BlockStateProvider {
                 modLoc("blocks/concrete_pillar_top"),
                 modLoc("blocks/concrete_pillar_top"));
 
+        columnBlockWithItem(ModBlocks.GNEISS_CHISELED,
+                modLoc("blocks/gneiss_chiseled"),
+                modLoc("blocks/gneiss_tile"),
+                modLoc("blocks/gneiss_tile"));
+
+        columnBlockWithItem(ModBlocks.METEOR_PILLAR,
+                modLoc("blocks/meteor_pillar"),
+                modLoc("blocks/meteor_pillar_top"),
+                modLoc("blocks/meteor_pillar_top"));
+
+        columnBlockWithItem(ModBlocks.METEOR_BATTERY,
+                modLoc("blocks/meteor_spawner_side"),
+                modLoc("blocks/meteor_power"),
+                modLoc("blocks/meteor_power"));
+
+        stairsAndSlabs(ModBlocks.REINFORCED_STONE, ModBlocks.REINFORCED_STONE_STAIRS, ModBlocks.BRICK_SLAB_REINFORCED_STONE);
+        stairsAndSlabs(ModBlocks.REINFORCED_BRICK, ModBlocks.REINFORCED_BRICK_STAIRS, ModBlocks.BRICK_SLAB_REINFORCED_BRICK);
+
         stairsAndSlabs(ModBlocks.ASPHALT, ModBlocks.ASPHALT_STAIRS, ModBlocks.CONCRETE_SLAB_ASPHALT);
         stairsAndSlabs(ModBlocks.CONCRETE, ModBlocks.CONCRETE_STAIRS, ModBlocks.CONCRETE_SLAB_CONCRETE);
         stairsAndSlabs(ModBlocks.CONCRETE_ASBESTOS, ModBlocks.CONCRETE_ASBESTOS_STAIRS, ModBlocks.CONCRETE_SLAB_CONCRETE_ASBESTOS);

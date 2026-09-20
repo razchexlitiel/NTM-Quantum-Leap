@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ntm_q:block/brick_slab.reinforced_brick"
+    },
+    "type=double": {
+      "model": "ntm_q:block/reinforced_brick"
+    },
+    "type=top": {
+      "model": "ntm_q:block/brick_slab.reinforced_brick_top"
+    }
+  }
+}

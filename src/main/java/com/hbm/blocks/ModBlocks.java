@@ -105,6 +105,128 @@ public class ModBlocks {
             () -> new Block(BlockBehaviour.Properties.of()
                     .strength(20.0F, 500.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
 
+    // ─── ГНЕЙС (Stone/Gneiss family) ─────────────────────────────
+    public static final RegistryObject<Block> STONE_GNEISS = registerBlock("stone_gneiss",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(1.5F, 10.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> GNEISS_BRICK = registerBlock("gneiss_brick",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(1.5F, 10.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> GNEISS_TILE = registerBlock("gneiss_tile",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(1.5F, 10.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+
+    // ─── УСИЛЕННЫЕ (Reinforced family) ───────────────────────────
+    public static final RegistryObject<Block> REINFORCED_BRICK = registerBlock("reinforced_brick",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 300.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> REINFORCED_STONE = registerBlock("reinforced_stone",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 100.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> REINFORCED_DUCRETE = registerBlock("reinforced_ducrete",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(20.0F, 1000.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> REINFORCED_LIGHT = registerBlock("reinforced_light",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 80.0F).sound(SoundType.STONE)
+                    .lightLevel(state -> 15).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> REINFORCED_SAND = registerBlock("reinforced_sand",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 40.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+
+    // ─── МЕТЕОРИТ (Meteor family) ────────────────────────────────
+    public static final RegistryObject<Block> BLOCK_METEOR = registerBlock("block_meteor",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> BLOCK_METEOR_COBBLE = registerBlock("block_meteor_cobble",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> BLOCK_METEOR_BROKEN = registerBlock("block_meteor_broken",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> BLOCK_METEOR_MOLTEN = registerBlock("block_meteor_molten",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE)
+                    .lightLevel(state -> 11).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> BLOCK_METEOR_TREASURE = registerBlock("block_meteor_treasure",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> METEOR_POLISHED = registerBlock("meteor_polished",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> METEOR_BRICK = registerBlock("meteor_brick",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> METEOR_BRICK_MOSSY = registerBlock("meteor_brick_mossy",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> METEOR_BRICK_CRACKED = registerBlock("meteor_brick_cracked",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> METEOR_BRICK_CHISELED = registerBlock("meteor_brick_chiseled",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+
+    // ─── ЛАБОРАТОРНАЯ ПЛИТКА (Lab tiles) ─────────────────────────
+    public static final RegistryObject<Block> TILE_LAB = registerBlock("tile_lab",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(1.0F, 20.0F).sound(SoundType.GLASS)));
+    public static final RegistryObject<Block> TILE_LAB_CRACKED = registerBlock("tile_lab_cracked",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(1.0F, 20.0F).sound(SoundType.GLASS)));
+    public static final RegistryObject<Block> TILE_LAB_BROKEN = registerBlock("tile_lab_broken",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(1.0F, 20.0F).sound(SoundType.GLASS)));
+
+    // ─── ДЖУНГЛЕВЫЕ КИРПИЧИ (Jungle bricks) ─────────────────────
+    public static final RegistryObject<Block> BRICK_JUNGLE = registerBlock("brick_jungle",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> BRICK_JUNGLE_CRACKED = registerBlock("brick_jungle_cracked",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> BRICK_JUNGLE_LAVA = registerBlock("brick_jungle_lava",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE)
+                    .lightLevel(state -> 5).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> BRICK_JUNGLE_OOZE = registerBlock("brick_jungle_ooze",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE)
+                    .lightLevel(state -> 5).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> BRICK_JUNGLE_MYSTIC = registerBlock("brick_jungle_mystic",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE)
+                    .lightLevel(state -> 5).requiresCorrectToolForDrops()));
+
+    // ─── CMB-КИРПИЧ (CMB bricks) ────────────────────────────────
+    public static final RegistryObject<Block> CMB_BRICK = registerBlock("cmb_brick",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(25.0F, 5000.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> CMB_BRICK_REINFORCED = registerBlock("cmb_brick_reinforced",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(25.0F, 50000.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+
+    // ─── КОЛОННЫ (Column blocks) ─────────────────────────────────
+    public static final RegistryObject<Block> GNEISS_CHISELED = registerBlock("gneiss_chiseled",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(1.5F, 10.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> METEOR_PILLAR = registerBlock("meteor_pillar",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+    public static final RegistryObject<Block> METEOR_BATTERY = registerBlock("meteor_battery",
+            () -> new Block(BlockBehaviour.Properties.of()
+                    .strength(15.0F, 360.0F).sound(SoundType.STONE).requiresCorrectToolForDrops()));
+
+    public static final RegistryObject<StairBlock> REINFORCED_STONE_STAIRS = registerBlock("reinforced_stone_stairs",
+            () -> new StairBlock(REINFORCED_STONE.get().defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(REINFORCED_STONE.get())));
+    public static final RegistryObject<StairBlock> REINFORCED_BRICK_STAIRS = registerBlock("reinforced_brick_stairs",
+            () -> new StairBlock(REINFORCED_BRICK.get().defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(REINFORCED_BRICK.get())));
+
+    public static final RegistryObject<SlabBlock> BRICK_SLAB_REINFORCED_STONE = registerBlock("brick_slab.reinforced_stone",
+            () -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(REINFORCED_STONE.get())));
+    public static final RegistryObject<SlabBlock> BRICK_SLAB_REINFORCED_BRICK = registerBlock("brick_slab.reinforced_brick",
+            () -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(REINFORCED_BRICK.get())));
+
     public static final RegistryObject<StairBlock> ASPHALT_STAIRS = registerBlock("asphalt_stairs",
             () -> new StairBlock(ASPHALT.get().defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(ASPHALT.get())));
     public static final RegistryObject<StairBlock> CONCRETE_STAIRS = registerBlock("concrete_stairs",
@@ -163,12 +285,18 @@ public class ModBlocks {
     public static final RegistryObject<SlabBlock> BRICK_SLAB_OBSIDIAN = registerBlock("brick_slab.brick_obsidian",
             () -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(BRICK_OBSIDIAN.get())));
 
-    /** Кубические блоки — только для датагена блокстейтов/моделей, НЕ для креатива. */
     public static final List<RegistryObject<Block>> CUBE_BLOCKS = List.of(
             BRICK_CONCRETE, BRICK_CONCRETE_BROKEN, BRICK_CONCRETE_CRACKED, BRICK_CONCRETE_MARKED, BRICK_CONCRETE_MOSSY,
             BRICK_FIRE, BRICK_OBSIDIAN, BRICK_LIGHT, BRICK_ASBESTOS, BRICK_COMPOUND, BRICK_DUCRETE,
             BASALT, BASALT_BRICK, BASALT_POLISHED, BASALT_SMOOTH, BASALT_TILES,
-            CONCRETE_REBAR, ASPHALT_LIGHT, DUCRETE
+            CONCRETE_REBAR, ASPHALT_LIGHT, DUCRETE,
+            STONE_GNEISS, GNEISS_BRICK, GNEISS_TILE,
+            REINFORCED_BRICK, REINFORCED_STONE, REINFORCED_DUCRETE, REINFORCED_LIGHT, REINFORCED_SAND,
+            BLOCK_METEOR, BLOCK_METEOR_COBBLE, BLOCK_METEOR_BROKEN, BLOCK_METEOR_MOLTEN, BLOCK_METEOR_TREASURE,
+            METEOR_POLISHED, METEOR_BRICK, METEOR_BRICK_MOSSY, METEOR_BRICK_CRACKED, METEOR_BRICK_CHISELED,
+            TILE_LAB, TILE_LAB_CRACKED, TILE_LAB_BROKEN,
+            BRICK_JUNGLE, BRICK_JUNGLE_CRACKED, BRICK_JUNGLE_LAVA, BRICK_JUNGLE_OOZE, BRICK_JUNGLE_MYSTIC,
+            CMB_BRICK, CMB_BRICK_REINFORCED
     );
 
     static {
@@ -239,6 +367,47 @@ public class ModBlocks {
         ExplosionTooltipRegistry.register(BRICK_COMPOUND);
         ExplosionTooltipRegistry.register(BRICK_COMPOUND_STAIRS);
         ExplosionTooltipRegistry.register(BRICK_SLAB_COMPOUND);
+
+        // УСИЛЕННЫЕ
+        ExplosionTooltipRegistry.register(REINFORCED_BRICK);
+        ExplosionTooltipRegistry.register(REINFORCED_STONE);
+        ExplosionTooltipRegistry.register(REINFORCED_DUCRETE);
+        ExplosionTooltipRegistry.register(REINFORCED_LIGHT);
+        ExplosionTooltipRegistry.register(REINFORCED_SAND);
+        ExplosionTooltipRegistry.register(REINFORCED_STONE_STAIRS);
+        ExplosionTooltipRegistry.register(REINFORCED_BRICK_STAIRS);
+        ExplosionTooltipRegistry.register(BRICK_SLAB_REINFORCED_STONE);
+        ExplosionTooltipRegistry.register(BRICK_SLAB_REINFORCED_BRICK);
+
+        // МЕТЕОРИТ
+        ExplosionTooltipRegistry.register(BLOCK_METEOR);
+        ExplosionTooltipRegistry.register(BLOCK_METEOR_COBBLE);
+        ExplosionTooltipRegistry.register(BLOCK_METEOR_BROKEN);
+        ExplosionTooltipRegistry.register(BLOCK_METEOR_MOLTEN);
+        ExplosionTooltipRegistry.register(BLOCK_METEOR_TREASURE);
+        ExplosionTooltipRegistry.register(METEOR_POLISHED);
+        ExplosionTooltipRegistry.register(METEOR_BRICK);
+        ExplosionTooltipRegistry.register(METEOR_BRICK_MOSSY);
+        ExplosionTooltipRegistry.register(METEOR_BRICK_CRACKED);
+        ExplosionTooltipRegistry.register(METEOR_BRICK_CHISELED);
+        ExplosionTooltipRegistry.register(METEOR_PILLAR);
+        ExplosionTooltipRegistry.register(METEOR_BATTERY);
+
+        // ЛАБОРАТОРНАЯ ПЛИТКА
+        ExplosionTooltipRegistry.register(TILE_LAB);
+        ExplosionTooltipRegistry.register(TILE_LAB_CRACKED);
+        ExplosionTooltipRegistry.register(TILE_LAB_BROKEN);
+
+        // ДЖУНГЛЕВЫЕ КИРПИЧИ
+        ExplosionTooltipRegistry.register(BRICK_JUNGLE);
+        ExplosionTooltipRegistry.register(BRICK_JUNGLE_CRACKED);
+        ExplosionTooltipRegistry.register(BRICK_JUNGLE_LAVA);
+        ExplosionTooltipRegistry.register(BRICK_JUNGLE_OOZE);
+        ExplosionTooltipRegistry.register(BRICK_JUNGLE_MYSTIC);
+
+        // CMB
+        ExplosionTooltipRegistry.register(CMB_BRICK);
+        ExplosionTooltipRegistry.register(CMB_BRICK_REINFORCED);
     }
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {

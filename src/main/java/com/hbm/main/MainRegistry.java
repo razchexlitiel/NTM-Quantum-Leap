@@ -63,6 +63,43 @@ public class MainRegistry {
             event.accept(ModBlocks.ASPHALT_LIGHT);
             event.accept(ModBlocks.DUCRETE);
 
+            event.accept(ModBlocks.STONE_GNEISS);
+            event.accept(ModBlocks.GNEISS_BRICK);
+            event.accept(ModBlocks.GNEISS_TILE);
+            event.accept(ModBlocks.GNEISS_CHISELED);
+
+            event.accept(ModBlocks.REINFORCED_BRICK);
+            event.accept(ModBlocks.REINFORCED_STONE);
+            event.accept(ModBlocks.REINFORCED_DUCRETE);
+            event.accept(ModBlocks.REINFORCED_LIGHT);
+            event.accept(ModBlocks.REINFORCED_SAND);
+
+            event.accept(ModBlocks.BLOCK_METEOR);
+            event.accept(ModBlocks.BLOCK_METEOR_COBBLE);
+            event.accept(ModBlocks.BLOCK_METEOR_BROKEN);
+            event.accept(ModBlocks.BLOCK_METEOR_MOLTEN);
+            event.accept(ModBlocks.BLOCK_METEOR_TREASURE);
+            event.accept(ModBlocks.METEOR_POLISHED);
+            event.accept(ModBlocks.METEOR_BRICK);
+            event.accept(ModBlocks.METEOR_BRICK_MOSSY);
+            event.accept(ModBlocks.METEOR_BRICK_CRACKED);
+            event.accept(ModBlocks.METEOR_BRICK_CHISELED);
+            event.accept(ModBlocks.METEOR_PILLAR);
+            event.accept(ModBlocks.METEOR_BATTERY);
+
+            event.accept(ModBlocks.TILE_LAB);
+            event.accept(ModBlocks.TILE_LAB_CRACKED);
+            event.accept(ModBlocks.TILE_LAB_BROKEN);
+
+            event.accept(ModBlocks.BRICK_JUNGLE);
+            event.accept(ModBlocks.BRICK_JUNGLE_CRACKED);
+            event.accept(ModBlocks.BRICK_JUNGLE_LAVA);
+            event.accept(ModBlocks.BRICK_JUNGLE_OOZE);
+            event.accept(ModBlocks.BRICK_JUNGLE_MYSTIC);
+
+            event.accept(ModBlocks.CMB_BRICK);
+            event.accept(ModBlocks.CMB_BRICK_REINFORCED);
+
             event.accept(ModBlocks.ASPHALT_STAIRS);
             event.accept(ModBlocks.CONCRETE_STAIRS);
             event.accept(ModBlocks.CONCRETE_ASBESTOS_STAIRS);
@@ -78,6 +115,9 @@ public class MainRegistry {
             event.accept(ModBlocks.BRICK_COMPOUND_STAIRS);
             event.accept(ModBlocks.BRICK_DUCRETE_STAIRS);
 
+            event.accept(ModBlocks.REINFORCED_STONE_STAIRS);
+            event.accept(ModBlocks.REINFORCED_BRICK_STAIRS);
+
             event.accept(ModBlocks.CONCRETE_SLAB_CONCRETE);
             event.accept(ModBlocks.CONCRETE_SLAB_ASPHALT);
             event.accept(ModBlocks.CONCRETE_SLAB_CONCRETE_ASBESTOS);
@@ -92,6 +132,9 @@ public class MainRegistry {
             event.accept(ModBlocks.BRICK_SLAB_FIRE);
             event.accept(ModBlocks.BRICK_SLAB_LIGHT);
             event.accept(ModBlocks.BRICK_SLAB_OBSIDIAN);
+
+            event.accept(ModBlocks.BRICK_SLAB_REINFORCED_STONE);
+            event.accept(ModBlocks.BRICK_SLAB_REINFORCED_BRICK);
         }
 
         if (event.getTab() == Tabs.TAB_PARTS.get()) {

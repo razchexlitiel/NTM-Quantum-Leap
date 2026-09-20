@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ntm_q:block/reinforced_brick"
+    }
+  }
+}

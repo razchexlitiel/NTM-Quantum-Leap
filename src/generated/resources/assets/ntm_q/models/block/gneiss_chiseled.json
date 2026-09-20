@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "ntm_q:blocks/gneiss_tile",
+    "side": "ntm_q:blocks/gneiss_chiseled",
+    "top": "ntm_q:blocks/gneiss_tile"
+  }
+}

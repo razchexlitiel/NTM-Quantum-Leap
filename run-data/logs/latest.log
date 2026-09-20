@@ -1,69 +1,71 @@
-[20сент.2026 23:08:16.063] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_userdev_data, --assetIndex, 17, --assetsDir, C:\Users\Администратор\.gradle\caches\forge_gradle\assets, --gameDir, ., --mod, ntm_q, --all, --output, C:\Users\Администратор\Desktop\NTM-Quantum-Leap\src\generated\resources, --existing, C:\Users\Администратор\Desktop\NTM-Quantum-Leap\src\main\resources]
-[20сент.2026 23:08:16.068] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.9+10-LTS
-[20сент.2026 23:08:16.069] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.2.4 starting: java version 21.0.9 by Microsoft; OS Windows 11 arch amd64 version 10.0
-[20сент.2026 23:08:16.210] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forge_userdev_data
-[20сент.2026 23:08:16.335] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:///C:/Users/Администратор/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.7/8ab114ac385e6dbdad5efafe28aba4df8120915f/mixin-0.8.7.jar!/ Service=ModLauncher Env=UNKNOWN
-[20сент.2026 23:08:18.778] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 4 dependencies adding them to mods collection
-[20сент.2026 23:08:20.197] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[20сент.2026 23:08:20.241] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forge_userdev_data' with arguments [--gameDir, ., --assetsDir, C:\Users\Администратор\.gradle\caches\forge_gradle\assets, --assetIndex, 17, --mod, ntm_q, --all, --output, C:\Users\Администратор\Desktop\NTM-Quantum-Leap\src\generated\resources, --existing, C:\Users\Администратор\Desktop\NTM-Quantum-Leap\src\main\resources]
-[20сент.2026 23:08:20.277] [main/WARN] [mixin/]: Reference map 'xaerolib.refmap.json' for xaerolib.mixins.json could not be read. If this is a development environment you can ignore this message
-[20сент.2026 23:08:20.278] [main/WARN] [mixin/]: Reference map 'xaerolib.refmap.json' for xaerolib.forge.mixins.json could not be read. If this is a development environment you can ignore this message
-[20сент.2026 23:08:20.384] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerohud.mixins.json could not be read. If this is a development environment you can ignore this message
-[20сент.2026 23:08:20.385] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerohud.forge.mixins.json could not be read. If this is a development environment you can ignore this message
-[20сент.2026 23:08:20.386] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerominimap.mixins.json could not be read. If this is a development environment you can ignore this message
-[20сент.2026 23:08:20.387] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerominimap.forge.mixins.json could not be read. If this is a development environment you can ignore this message
-[20сент.2026 23:08:20.390] [main/WARN] [mixin/]: Reference map 'xaeroworldmap.refmap.json' for xaeroworldmap.mixins.json could not be read. If this is a development environment you can ignore this message
-[20сент.2026 23:08:20.391] [main/WARN] [mixin/]: Reference map 'xaeroworldmap.refmap.json' for xaeroworldmap.forge.mixins.json could not be read. If this is a development environment you can ignore this message
-[20сент.2026 23:08:20.441] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[20сент.2026 23:08:20.460] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[20сент.2026 23:08:20.461] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[20сент.2026 23:08:20.462] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[20сент.2026 23:08:20.523] [main/WARN] [mixin/]: Error loading class: net/neoforged/neoforge/common/SimpleTier (java.lang.ClassNotFoundException: net.neoforged.neoforge.common.SimpleTier)
-[20сент.2026 23:08:20.524] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[20сент.2026 23:08:20.542] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[20сент.2026 23:08:20.543] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[20сент.2026 23:08:20.543] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[20сент.2026 23:08:20.543] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[20сент.2026 23:08:20.544] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[20сент.2026 23:08:20.545] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
-[20сент.2026 23:08:20.566] [main/WARN] [mixin/]: Error loading class: net/neoforged/neoforge/common/SimpleTier (java.lang.ClassNotFoundException: net.neoforged.neoforge.common.SimpleTier)
-[20сент.2026 23:08:20.569] [main/WARN] [mixin/]: Error loading class: net/neoforged/neoforge/common/SimpleTier (java.lang.ClassNotFoundException: net.neoforged.neoforge.common.SimpleTier)
-[20сент.2026 23:08:21.072] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.3.5).
-[20сент.2026 23:08:27.591] [modloading-worker-0/INFO] [com.hbm.main.MainRegistry/]: Initializing NTM: Quantum Leap...
-[20сент.2026 23:08:27.639] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 52.1.0, for MC 1.21.1 with MCP 20240808.132146
-[20сент.2026 23:08:27.639] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v52.1.0 Initialized
-[20сент.2026 23:08:27.711] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: World Map found!
-[20сент.2026 23:08:27.712] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: No Optifine!
-[20сент.2026 23:08:27.712] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: No Vivecraft!
-[20сент.2026 23:08:27.724] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Opening jdk.naming.dns/com.sun.jndi.dns to java.naming
-[20сент.2026 23:08:27.752] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering common data for channel xaeroworldmap:main!
-[20сент.2026 23:08:27.780] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering client data for channel xaeroworldmap:main!
-[20сент.2026 23:08:27.806] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary common config for channel xaeroworldmap:main!
-[20сент.2026 23:08:27.825] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading server config profiles for channel xaeroworldmap:main!
-[20сент.2026 23:08:27.844] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary client config for channel xaeroworldmap:main!
-[20сент.2026 23:08:27.860] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading client config profiles for channel xaeroworldmap:main!
-[20сент.2026 23:08:27.870] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering common data for channel xaerolib:main!
-[20сент.2026 23:08:27.871] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering client data for channel xaerolib:main!
-[20сент.2026 23:08:27.872] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary common config for channel xaerolib:main!
-[20сент.2026 23:08:27.889] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading server config profiles for channel xaerolib:main!
-[20сент.2026 23:08:27.896] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary client config for channel xaerolib:main!
-[20сент.2026 23:08:27.913] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading client config profiles for channel xaerolib:main!
-[20сент.2026 23:08:27.929] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering common data for channel xaerominimap:main!
-[20сент.2026 23:08:27.958] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering client data for channel xaerominimap:main!
-[20сент.2026 23:08:27.981] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary common config for channel xaerominimap:main!
-[20сент.2026 23:08:27.991] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading server config profiles for channel xaerominimap:main!
-[20сент.2026 23:08:27.996] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary client config for channel xaerominimap:main!
-[20сент.2026 23:08:28.006] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading client config profiles for channel xaerominimap:main!
-[20сент.2026 23:08:28.050] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
-[20сент.2026 23:08:28.055] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 2.812 milliseconds
-[20сент.2026 23:08:28.262] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [ntm_q]
-[20сент.2026 23:08:28.316] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Администратор/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21.1-52.1.0_mapped_official_1.21.1/forge-1.21.1-52.1.0_mapped_official_1.21.1-recomp.jar%230!/assets/.mcassetsroot' uses unexpected schema
-[20сент.2026 23:08:28.316] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Администратор/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21.1-52.1.0_mapped_official_1.21.1/forge-1.21.1-52.1.0_mapped_official_1.21.1-recomp.jar%230!/data/.mcassetsroot' uses unexpected schema
-[20сент.2026 23:08:28.461] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: ntm_q
-[20сент.2026 23:08:28.476] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: ntm_q finished after 14 ms
-[20сент.2026 23:08:28.476] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: ntm_q
-[20сент.2026 23:08:28.688] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: ntm_q finished after 210 ms
-[20сент.2026 23:08:28.688] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
-[20сент.2026 23:08:28.724] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 36 ms
-[20сент.2026 23:08:28.724] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 263 ms
-[20сент.2026 23:08:28.731] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 260, old count: 260, new count: 261, removed stale: 0, written: 0
+[20сент.2026 23:41:02.041] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forge_userdev_data, --assetIndex, 17, --assetsDir, C:\Users\Администратор\.gradle\caches\forge_gradle\assets, --gameDir, ., --mod, ntm_q, --all, --output, C:\Users\Администратор\Desktop\NTM-Quantum-Leap\src\generated\resources, --existing, C:\Users\Администратор\Desktop\NTM-Quantum-Leap\src\main\resources]
+[20сент.2026 23:41:02.045] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Microsoft OpenJDK 64-Bit Server VM 21.0.9+10-LTS
+[20сент.2026 23:41:02.045] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.2.4 starting: java version 21.0.9 by Microsoft; OS Windows 11 arch amd64 version 10.0
+[20сент.2026 23:41:02.185] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forge_userdev_data
+[20сент.2026 23:41:02.280] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=jar:file:///C:/Users/Администратор/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.7/8ab114ac385e6dbdad5efafe28aba4df8120915f/mixin-0.8.7.jar!/ Service=ModLauncher Env=UNKNOWN
+[20сент.2026 23:41:04.092] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 4 dependencies adding them to mods collection
+[20сент.2026 23:41:04.896] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[20сент.2026 23:41:04.926] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forge_userdev_data' with arguments [--gameDir, ., --assetsDir, C:\Users\Администратор\.gradle\caches\forge_gradle\assets, --assetIndex, 17, --mod, ntm_q, --all, --output, C:\Users\Администратор\Desktop\NTM-Quantum-Leap\src\generated\resources, --existing, C:\Users\Администратор\Desktop\NTM-Quantum-Leap\src\main\resources]
+[20сент.2026 23:41:04.960] [main/WARN] [mixin/]: Reference map 'xaerolib.refmap.json' for xaerolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[20сент.2026 23:41:04.961] [main/WARN] [mixin/]: Reference map 'xaerolib.refmap.json' for xaerolib.forge.mixins.json could not be read. If this is a development environment you can ignore this message
+[20сент.2026 23:41:05.029] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerohud.mixins.json could not be read. If this is a development environment you can ignore this message
+[20сент.2026 23:41:05.029] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerohud.forge.mixins.json could not be read. If this is a development environment you can ignore this message
+[20сент.2026 23:41:05.030] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerominimap.mixins.json could not be read. If this is a development environment you can ignore this message
+[20сент.2026 23:41:05.032] [main/WARN] [mixin/]: Reference map 'xaerominimap.refmap.json' for xaerominimap.forge.mixins.json could not be read. If this is a development environment you can ignore this message
+[20сент.2026 23:41:05.033] [main/WARN] [mixin/]: Reference map 'xaeroworldmap.refmap.json' for xaeroworldmap.mixins.json could not be read. If this is a development environment you can ignore this message
+[20сент.2026 23:41:05.034] [main/WARN] [mixin/]: Reference map 'xaeroworldmap.refmap.json' for xaeroworldmap.forge.mixins.json could not be read. If this is a development environment you can ignore this message
+[20сент.2026 23:41:05.073] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20сент.2026 23:41:05.086] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20сент.2026 23:41:05.087] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20сент.2026 23:41:05.087] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20сент.2026 23:41:05.123] [main/WARN] [mixin/]: Error loading class: net/neoforged/neoforge/common/SimpleTier (java.lang.ClassNotFoundException: net.neoforged.neoforge.common.SimpleTier)
+[20сент.2026 23:41:05.124] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20сент.2026 23:41:05.134] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20сент.2026 23:41:05.135] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20сент.2026 23:41:05.135] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20сент.2026 23:41:05.135] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20сент.2026 23:41:05.136] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20сент.2026 23:41:05.136] [main/WARN] [mixin/]: Mixin environment was unable to detect the current side, sided mixins will not be applied
+[20сент.2026 23:41:05.150] [main/WARN] [mixin/]: Error loading class: net/neoforged/neoforge/common/SimpleTier (java.lang.ClassNotFoundException: net.neoforged.neoforge.common.SimpleTier)
+[20сент.2026 23:41:05.151] [main/WARN] [mixin/]: Error loading class: net/neoforged/neoforge/common/SimpleTier (java.lang.ClassNotFoundException: net.neoforged.neoforge.common.SimpleTier)
+[20сент.2026 23:41:05.465] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.3.5).
+[20сент.2026 23:41:09.819] [modloading-worker-0/INFO] [com.hbm.main.MainRegistry/]: Initializing NTM: Quantum Leap...
+[20сент.2026 23:41:09.845] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 52.1.0, for MC 1.21.1 with MCP 20240808.132146
+[20сент.2026 23:41:09.845] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v52.1.0 Initialized
+[20сент.2026 23:41:09.903] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: World Map found!
+[20сент.2026 23:41:09.904] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: No Optifine!
+[20сент.2026 23:41:09.904] [modloading-worker-0/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero's Minimap: No Vivecraft!
+[20сент.2026 23:41:09.916] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Opening jdk.naming.dns/com.sun.jndi.dns to java.naming
+[20сент.2026 23:41:09.919] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering common data for channel xaerominimap:main!
+[20сент.2026 23:41:09.954] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Registering client data for channel xaerominimap:main!
+[20сент.2026 23:41:09.981] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary common config for channel xaerominimap:main!
+[20сент.2026 23:41:09.990] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading server config profiles for channel xaerominimap:main!
+[20сент.2026 23:41:09.998] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading primary client config for channel xaerominimap:main!
+[20сент.2026 23:41:10.003] [modloading-worker-0/INFO] [xaero.common.HudMod/]: Loading client config profiles for channel xaerominimap:main!
+[20сент.2026 23:41:10.012] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering common data for channel xaeroworldmap:main!
+[20сент.2026 23:41:10.019] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Registering client data for channel xaeroworldmap:main!
+[20сент.2026 23:41:10.027] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary common config for channel xaeroworldmap:main!
+[20сент.2026 23:41:10.035] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading server config profiles for channel xaeroworldmap:main!
+[20сент.2026 23:41:10.041] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading primary client config for channel xaeroworldmap:main!
+[20сент.2026 23:41:10.047] [modloading-worker-0/INFO] [xaero.map.WorldMap/]: Loading client config profiles for channel xaeroworldmap:main!
+[20сент.2026 23:41:10.054] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering common data for channel xaerolib:main!
+[20сент.2026 23:41:10.055] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Registering client data for channel xaerolib:main!
+[20сент.2026 23:41:10.056] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary common config for channel xaerolib:main!
+[20сент.2026 23:41:10.062] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading server config profiles for channel xaerolib:main!
+[20сент.2026 23:41:10.069] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading primary client config for channel xaerolib:main!
+[20сент.2026 23:41:10.074] [modloading-worker-0/INFO] [xaero.lib.XaeroLib/]: Loading client config profiles for channel xaerolib:main!
+[20сент.2026 23:41:10.130] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[20сент.2026 23:41:10.134] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 2.215 milliseconds
+[20сент.2026 23:41:10.299] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [ntm_q]
+[20сент.2026 23:41:10.347] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Администратор/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21.1-52.1.0_mapped_official_1.21.1/forge-1.21.1-52.1.0_mapped_official_1.21.1-recomp.jar%230!/assets/.mcassetsroot' uses unexpected schema
+[20сент.2026 23:41:10.347] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/Администратор/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21.1-52.1.0_mapped_official_1.21.1/forge-1.21.1-52.1.0_mapped_official_1.21.1-recomp.jar%230!/data/.mcassetsroot' uses unexpected schema
+[20сент.2026 23:41:10.519] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: ntm_q
+[20сент.2026 23:41:10.533] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: ntm_q finished after 13 ms
+[20сент.2026 23:41:10.533] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: ntm_q
+[20сент.2026 23:41:10.744] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: ntm_q finished after 210 ms
+[20сент.2026 23:41:10.744] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id ntm_q
+[20сент.2026 23:41:10.760] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id ntm_q finished after 14 ms
+[20сент.2026 23:41:10.760] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[20сент.2026 23:41:10.786] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 26 ms
+[20сент.2026 23:41:10.786] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 267 ms
+[20сент.2026 23:41:10.792] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 411, old count: 411, new count: 412, removed stale: 0, written: 0

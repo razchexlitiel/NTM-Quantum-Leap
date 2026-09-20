@@ -3,6 +3,7 @@ package com.hbm.datagen;
 import com.hbm.datagen.assets.ModBlockStateProvider;
 import com.hbm.datagen.assets.ModItemModelProvider;
 import com.hbm.datagen.stats.ModBlockLootTableProvider;
+import com.hbm.datagen.stats.ModBlockTagProvider;
 import com.hbm.lib.Reference;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
@@ -30,6 +31,7 @@ public class DataGenerators {
 
         generator.addProvider(event.includeClient(), new ModItemModelProvider(packOutput, existingFileHelper));
         generator.addProvider(event.includeClient(), new ModBlockStateProvider(packOutput, existingFileHelper));
+        generator.addProvider(event.includeServer(), new ModBlockTagProvider(packOutput, lookupProvider, existingFileHelper));
         generator.addProvider(event.includeServer(), new LootTableProvider(
                 packOutput,
                 Set.of(),
