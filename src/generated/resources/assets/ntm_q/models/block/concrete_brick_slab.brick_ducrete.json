@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "ntm_q:blocks/brick_ducrete",
+    "side": "ntm_q:blocks/brick_ducrete",
+    "top": "ntm_q:blocks/brick_ducrete"
+  }
+}

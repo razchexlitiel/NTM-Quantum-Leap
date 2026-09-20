@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "ntm_q:blocks/brick_asbestos",
+    "side": "ntm_q:blocks/brick_asbestos",
+    "top": "ntm_q:blocks/brick_asbestos"
+  }
+}

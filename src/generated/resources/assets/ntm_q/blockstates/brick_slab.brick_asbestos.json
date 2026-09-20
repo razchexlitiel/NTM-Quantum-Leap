@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ntm_q:block/brick_slab.brick_asbestos"
+    },
+    "type=double": {
+      "model": "ntm_q:block/brick_asbestos"
+    },
+    "type=top": {
+      "model": "ntm_q:block/brick_slab.brick_asbestos_top"
+    }
+  }
+}

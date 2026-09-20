@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ntm_q:block/brick_slab.brick_compound"
+    },
+    "type=double": {
+      "model": "ntm_q:block/brick_compound"
+    },
+    "type=top": {
+      "model": "ntm_q:block/brick_slab.brick_compound_top"
+    }
+  }
+}

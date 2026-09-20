@@ -1,4 +1,5 @@
 {
+  "tooltip.ntm_q.explosion_resistance": "Blast Resistance: %s",
   "achievement.acidizer.desc": "oof ow my skin",
   "achievement.acidizer": "Acidic",
   "achievement.assembly.desc": "Wait, it's already 1 am?",
@@ -4788,6 +4789,9 @@
   "item.ntm_q.xanax": "NAXA Anti-Digamma Medication",
   "item.xanax.desc": "Removes 500mDRX",
   "item.ntm_q.zirconium_legs": "Zirconium Pants",
+  "itemGroup.ntm_q.blocks": "NTM Ores and Blocks",
+  "itemGroup.ntm_q.consumable": "NTM Consumables and Gear",
+  "itemGroup.ntm_q.parts": "NTM Resources and Parts",
   "itemGroup.tabBlocks": "NTM Ores and Blocks",
   "itemGroup.tabConsumable": "NTM Consumables and Gear",
   "itemGroup.tabControl": "NTM Machine Items and Fuel",

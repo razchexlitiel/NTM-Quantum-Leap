@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ntm_q:block/concrete_brick_slab.brick_concrete_broken"
+    },
+    "type=double": {
+      "model": "ntm_q:block/brick_concrete_broken"
+    },
+    "type=top": {
+      "model": "ntm_q:block/concrete_brick_slab.brick_concrete_broken_top"
+    }
+  }
+}

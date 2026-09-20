@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "ntm_q:blocks/asphalt",
+    "side": "ntm_q:blocks/asphalt",
+    "top": "ntm_q:blocks/asphalt"
+  }
+}

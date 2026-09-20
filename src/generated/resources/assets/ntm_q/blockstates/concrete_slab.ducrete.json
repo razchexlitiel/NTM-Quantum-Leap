@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ntm_q:block/concrete_slab.ducrete"
+    },
+    "type=double": {
+      "model": "ntm_q:block/ducrete"
+    },
+    "type=top": {
+      "model": "ntm_q:block/concrete_slab.ducrete_top"
+    }
+  }
+}
